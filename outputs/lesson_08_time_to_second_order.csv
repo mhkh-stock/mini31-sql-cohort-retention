@@ -1,0 +1,9 @@
+bucket_order,bucket,customers,pct_of_all_cohort_customers,pct_of_repeaters
+1,0-7 days,83,5.54,8.53
+2,8-30 days,240,16.01,24.67
+3,31-60 days,223,14.88,22.92
+4,61-90 days,137,9.14,14.08
+5,91-180 days,174,11.61,17.88
+6,181-365 days,108,7.2,11.1
+7,over 365 days,8,0.53,0.82
+8,No second order yet,526,35.09,

@@ -1,0 +1,1538 @@
+customer_id,customer_name,city,segment,acquisition_channel,signup_date
+CUST-0001,Hassan Aslam,Kohat,Retail,Organic,2024-06-29
+CUST-0002,Saima Nazir,Mardan,Retail,Organic,2024-07-09
+CUST-0003,Fatima Malik,Abbottabad,Retail,Referral,2024-06-27
+CUST-0004,Noor Malik,Kohat,Retail,Social,2024-07-21
+CUST-0005,Mahnoor Aslam,Dera Ismail Khan,Retail,Social,2024-07-12
+CUST-0006,Hira Farooq,Dera Ismail Khan,Retail,Paid Search,2024-07-01
+CUST-0007,Noor Shah,Mardan,Retail,Referral,2024-07-08
+CUST-0008,Mahnoor Shah,Swat,Retail,Organic,2024-06-12
+CUST-0009,Tariq Aslam,Kohat,Retail,Social,2024-06-21
+CUST-0010,Hamza Khan,Abbottabad,Retail,Paid Search,2024-07-10
+CUST-0011,Mahnoor Aslam,Bannu,Retail,Promo Campaign,2024-06-29
+CUST-0012,Maryam Iqbal,Abbottabad,Retail,Paid Search,2024-06-25
+CUST-0013,Omar Hussain,Dera Ismail Khan,Retail,Organic,2024-07-02
+CUST-0014,Adnan Iqbal,Dera Ismail Khan,Retail,Referral,2024-06-30
+CUST-0015,Tariq Malik,Bannu,Retail,Paid Search,2024-06-29
+CUST-0016,Rabia Aziz,Mardan,Retail,Organic,2024-07-06
+CUST-0017,Zainab Hussain,Swat,Retail,Organic,2024-07-06
+CUST-0018,Omar Yousaf,Mardan,Retail,Organic,2024-07-08
+CUST-0019,Mahnoor Rehman,Peshawar,Retail,Organic,2024-07-13
+CUST-0020,Fatima Raza,Peshawar,Retail,Social,2024-07-06
+CUST-0021,Khalid Khan,Swat,Retail,Referral,2024-06-28
+CUST-0022,Shahid Aziz,Mardan,Retail,Organic,2024-07-10
+CUST-0023,Imran Shah,Abbottabad,Retail,Organic,2024-06-21
+CUST-0024,Waqas Khan,Bannu,Retail,Paid Search,2024-06-19
+CUST-0025,Noor Shah,Haripur,Retail,Paid Search,2024-06-22
+CUST-0026,Tariq Ali,Mardan,Retail,Organic,2024-07-05
+CUST-0027,Waqas Shah,Swat,Retail,Referral,2024-07-09
+CUST-0028,Shazia Malik,Haripur,Retail,Social,2024-07-04
+CUST-0029,Zainab Rehman,Kohat,Retail,Organic,2024-06-17
+CUST-0030,Rabia Shah,Peshawar,Retail,Social,2024-07-10
+CUST-0031,Rabia Ali,Kohat,Retail,Promo Campaign,2024-06-24
+CUST-0032,Shahid Yousaf,Mardan,Retail,Social,2024-07-11
+CUST-0033,Waqas Shah,Bannu,Retail,Referral,2024-07-14
+CUST-0034,Noor Ali,Dera Ismail Khan,Retail,Promo Campaign,2024-07-05
+CUST-0035,Sana Nazir,Bannu,Retail,Organic,2024-06-25
+CUST-0036,Usman Malik,Swat,Retail,Referral,2024-07-18
+CUST-0037,Rabia Rehman,Bannu,Retail,Paid Search,2024-07-03
+CUST-0038,Rabia Ali,Kohat,Retail,Organic,2024-07-26
+CUST-0039,Sana Khan,Dera Ismail Khan,Retail,Referral,2024-06-20
+CUST-0040,Noor Nazir,Dera Ismail Khan,Retail,Organic,2024-06-11
+CUST-0041,Saima Shah,Haripur,Retail,Referral,2024-06-18
+CUST-0042,Bilal Aziz,Abbottabad,Retail,Paid Search,2024-06-17
+CUST-0043,Hamza Ahmad,Haripur,Retail,Referral,2024-07-13
+CUST-0044,Hira Ahmad,Dera Ismail Khan,Retail,Paid Search,2024-07-17
+CUST-0045,Imran Khan,Dera Ismail Khan,Retail,Social,2024-07-15
+CUST-0046,Ali Hussain,Swat,Retail,Paid Search,2024-07-06
+CUST-0047,Ayesha Rehman,Mardan,Retail,Social,2024-07-11
+CUST-0048,Fatima Yousaf,Swat,Retail,Referral,2024-07-18
+CUST-0049,Waqas Ali,Swat,Retail,Paid Search,2024-06-23
+CUST-0050,Imran Aziz,Kohat,Retail,Paid Search,2024-07-02
+CUST-0051,Sana Rehman,Abbottabad,Retail,Social,2024-06-26
+CUST-0052,Khalid Hussain,Kohat,Retail,Organic,2024-07-06
+CUST-0053,Usman Ali,Kohat,Retail,Promo Campaign,2024-07-13
+CUST-0054,Mahnoor Ahmad,Kohat,Retail,Organic,2024-08-06
+CUST-0055,Imran Ahmad,Bannu,Retail,Paid Search,2024-08-22
+CUST-0056,Iqra Malik,Mardan,Retail,Paid Search,2024-07-30
+CUST-0057,Saima Hussain,Kohat,Retail,Organic,2024-08-05
+CUST-0058,Hassan Rehman,Peshawar,Retail,Paid Search,2024-07-28
+CUST-0059,Shazia Malik,Bannu,Retail,Paid Search,2024-08-12
+CUST-0060,Adnan Aslam,Dera Ismail Khan,Retail,Paid Search,2024-08-01
+CUST-0061,Waqas Aziz,Mardan,Retail,Organic,2024-07-23
+CUST-0062,Hira Yousaf,Kohat,Retail,Organic,2024-07-27
+CUST-0063,Ayesha Iqbal,Dera Ismail Khan,Retail,Paid Search,2024-07-23
+CUST-0064,Ahmed Iqbal,Abbottabad,Retail,Referral,2024-08-13
+CUST-0065,Bilal Ali,Swat,Retail,Promo Campaign,2024-08-17
+CUST-0066,Mahnoor Malik,Mardan,Retail,Organic,2024-07-21
+CUST-0067,Bilal Ahmad,Peshawar,Retail,Organic,2024-07-24
+CUST-0068,Khalid Ahmad,Kohat,Retail,Organic,2024-08-11
+CUST-0069,Waqas Ahmad,Mardan,Retail,Organic,2024-08-16
+CUST-0070,Fatima Farooq,Mardan,Retail,Paid Search,2024-07-20
+CUST-0071,Hamza Aslam,Mardan,Retail,Social,2024-07-29
+CUST-0072,Bilal Nazir,Peshawar,Retail,Paid Search,2024-07-25
+CUST-0073,Shazia Rehman,Bannu,Retail,Organic,2024-07-23
+CUST-0074,Hassan Rehman,Kohat,Retail,Social,2024-08-24
+CUST-0075,Zainab Aziz,Peshawar,Retail,Paid Search,2024-08-25
+CUST-0076,Fatima Ali,Haripur,Retail,Referral,2024-08-15
+CUST-0077,Fatima Shah,Dera Ismail Khan,Retail,Social,2024-08-04
+CUST-0078,Ali Nazir,Dera Ismail Khan,Retail,Paid Search,2024-07-27
+CUST-0079,Tariq Ali,Dera Ismail Khan,Retail,Referral,2024-07-19
+CUST-0080,Fatima Iqbal,Mardan,Retail,Referral,2024-07-28
+CUST-0081,Saima Nazir,Kohat,Retail,Paid Search,2024-07-19
+CUST-0082,Sana Farooq,Mardan,Retail,Organic,2024-08-01
+CUST-0083,Hamza Hussain,Mardan,Retail,Promo Campaign,2024-07-27
+CUST-0084,Noor Ali,Kohat,Retail,Organic,2024-08-11
+CUST-0085,Shahid Malik,Kohat,Retail,Referral,2024-08-21
+CUST-0086,Shazia Malik,Kohat,Retail,Referral,2024-07-21
+CUST-0087,Shazia Ali,Haripur,Retail,Organic,2024-07-29
+CUST-0088,Tariq Rehman,Dera Ismail Khan,Retail,Organic,2024-07-25
+CUST-0089,Rabia Rehman,Abbottabad,Retail,Organic,2024-07-26
+CUST-0090,Mahnoor Shah,Dera Ismail Khan,Retail,Organic,2024-07-23
+CUST-0091,Khalid Khan,Kohat,Retail,Organic,2024-08-23
+CUST-0092,Hira Nazir,Bannu,Retail,Paid Search,2024-08-10
+CUST-0093,Ayesha Aziz,Dera Ismail Khan,Retail,Paid Search,2024-08-13
+CUST-0094,Hamza Aziz,Swat,Retail,Organic,2024-08-07
+CUST-0095,Tariq Nazir,Peshawar,Retail,Referral,2024-08-16
+CUST-0096,Rabia Malik,Swat,Retail,Social,2024-08-09
+CUST-0097,Hassan Nazir,Kohat,Retail,Paid Search,2024-08-24
+CUST-0098,Ali Rehman,Swat,Retail,Social,2024-07-26
+CUST-0099,Imran Aslam,Haripur,Retail,Paid Search,2024-07-29
+CUST-0100,Ayesha Malik,Bannu,Retail,Organic,2024-08-20
+CUST-0101,Khalid Nazir,Dera Ismail Khan,Retail,Social,2024-07-15
+CUST-0102,Adnan Raza,Swat,Retail,Paid Search,2024-08-20
+CUST-0103,Bilal Yousaf,Mardan,Retail,Organic,2024-07-17
+CUST-0104,Iqra Ahmad,Swat,Retail,Social,2024-07-24
+CUST-0105,Omar Yousaf,Dera Ismail Khan,Retail,Organic,2024-08-19
+CUST-0106,Hamza Yousaf,Haripur,Retail,Paid Search,2024-08-12
+CUST-0107,Ahmed Aziz,Abbottabad,Retail,Social,2024-08-10
+CUST-0108,Sana Ahmad,Swat,Retail,Referral,2024-09-10
+CUST-0109,Mahnoor Ahmad,Haripur,Retail,Promo Campaign,2024-09-05
+CUST-0110,Maryam Aziz,Kohat,Retail,Promo Campaign,2024-08-21
+CUST-0111,Ali Yousaf,Mardan,Retail,Paid Search,2024-09-08
+CUST-0112,Iqra Ali,Dera Ismail Khan,Retail,Referral,2024-09-05
+CUST-0113,Noor Nazir,Peshawar,Retail,Social,2024-08-28
+CUST-0114,Ayesha Iqbal,Swat,Retail,Organic,2024-09-09
+CUST-0115,Maryam Iqbal,Kohat,Retail,Referral,2024-09-06
+CUST-0116,Mahnoor Shah,Bannu,Retail,Organic,2024-08-28
+CUST-0117,Waqas Malik,Kohat,Retail,Organic,2024-09-13
+CUST-0118,Usman Malik,Abbottabad,Retail,Organic,2024-09-11
+CUST-0119,Hira Aziz,Bannu,Retail,Social,2024-09-17
+CUST-0120,Hassan Ahmad,Peshawar,Retail,Promo Campaign,2024-09-06
+CUST-0121,Noor Iqbal,Haripur,Retail,Organic,2024-09-19
+CUST-0122,Zainab Raza,Bannu,Retail,Promo Campaign,2024-08-31
+CUST-0123,Zainab Aslam,Swat,Retail,Paid Search,2024-09-22
+CUST-0124,Shahid Ahmad,Haripur,Retail,Organic,2024-08-20
+CUST-0125,Bilal Raza,Abbottabad,Retail,Social,2024-08-31
+CUST-0126,Hira Aziz,Bannu,Retail,Referral,2024-08-27
+CUST-0127,Shahid Shah,Kohat,Retail,Promo Campaign,2024-09-28
+CUST-0128,Sana Aziz,Swat,Retail,Paid Search,2024-09-09
+CUST-0129,Hamza Shah,Haripur,Retail,Social,2024-08-19
+CUST-0130,Sana Aziz,Abbottabad,Retail,Social,2024-09-18
+CUST-0131,Khalid Rehman,Abbottabad,Retail,Organic,2024-09-02
+CUST-0132,Maryam Nazir,Haripur,Wholesale,Social,2024-08-11
+CUST-0133,Khalid Ahmad,Dera Ismail Khan,Retail,Organic,2024-08-27
+CUST-0134,Maryam Ahmad,Abbottabad,Retail,Social,2024-09-01
+CUST-0135,Adnan Aziz,Peshawar,Retail,Social,2024-09-06
+CUST-0136,Fatima Hussain,Mardan,Retail,Social,2024-08-19
+CUST-0137,Shazia Farooq,Kohat,Retail,Social,2024-09-03
+CUST-0138,Maryam Ahmad,Kohat,Retail,Organic,2024-09-05
+CUST-0139,Ahmed Iqbal,Mardan,Retail,Referral,2024-09-19
+CUST-0140,Hamza Malik,Mardan,Retail,Organic,2024-08-31
+CUST-0141,Shazia Ali,Swat,Retail,Organic,2024-09-14
+CUST-0142,Hira Yousaf,Mardan,Retail,Promo Campaign,2024-09-23
+CUST-0143,Zainab Iqbal,Peshawar,Retail,Organic,2024-08-25
+CUST-0144,Tariq Malik,Kohat,Retail,Organic,2024-09-12
+CUST-0145,Imran Malik,Bannu,Retail,Organic,2024-08-28
+CUST-0146,Saima Iqbal,Kohat,Retail,Organic,2024-09-02
+CUST-0147,Shahid Hussain,Swat,Retail,Social,2024-08-25
+CUST-0148,Usman Farooq,Swat,Retail,Social,2024-09-01
+CUST-0149,Khalid Hussain,Dera Ismail Khan,Retail,Social,2024-08-22
+CUST-0150,Tariq Aziz,Kohat,Retail,Paid Search,2024-08-28
+CUST-0151,Zainab Ali,Bannu,Retail,Paid Search,2024-08-19
+CUST-0152,Waqas Ahmad,Haripur,Retail,Organic,2024-08-29
+CUST-0153,Mahnoor Yousaf,Abbottabad,Retail,Social,2024-08-25
+CUST-0154,Mahnoor Iqbal,Bannu,Retail,Organic,2024-09-07
+CUST-0155,Adnan Farooq,Mardan,Retail,Organic,2024-09-18
+CUST-0156,Maryam Aslam,Abbottabad,Retail,Promo Campaign,2024-09-03
+CUST-0157,Zainab Farooq,Peshawar,Retail,Referral,2024-09-25
+CUST-0158,Shahid Yousaf,Kohat,Retail,Paid Search,2024-09-15
+CUST-0159,Ayesha Nazir,Peshawar,Retail,Organic,2024-09-14
+CUST-0160,Imran Khan,Mardan,Retail,Referral,2024-09-06
+CUST-0161,Ayesha Ahmad,Dera Ismail Khan,Retail,Organic,2024-09-14
+CUST-0162,Ahmed Ali,Kohat,Retail,Paid Search,2024-09-14
+CUST-0163,Tariq Iqbal,Mardan,Retail,Paid Search,2024-09-02
+CUST-0164,Sana Khan,Haripur,Retail,Organic,2024-09-08
+CUST-0165,Shazia Shah,Bannu,Retail,Organic,2024-08-31
+CUST-0166,Bilal Nazir,Dera Ismail Khan,Retail,Paid Search,2024-09-06
+CUST-0167,Ayesha Aslam,Abbottabad,Retail,Organic,2024-08-30
+CUST-0168,Maryam Iqbal,Peshawar,Retail,Organic,2024-09-12
+CUST-0169,Noor Malik,Haripur,Retail,Social,2024-09-25
+CUST-0170,Khalid Raza,Abbottabad,Retail,Paid Search,2024-10-02
+CUST-0171,Hamza Aslam,Peshawar,Retail,Social,2024-09-25
+CUST-0172,Fatima Yousaf,Mardan,Retail,Paid Search,2024-10-19
+CUST-0173,Maryam Ahmad,Mardan,Retail,Organic,2024-09-27
+CUST-0174,Bilal Yousaf,Abbottabad,Retail,Social,2024-09-27
+CUST-0175,Khalid Nazir,Swat,Retail,Referral,2024-10-08
+CUST-0176,Fatima Malik,Haripur,Retail,Promo Campaign,2024-09-29
+CUST-0177,Ahmed Raza,Peshawar,Retail,Organic,2024-10-13
+CUST-0178,Imran Aziz,Haripur,Retail,Organic,2024-10-12
+CUST-0179,Rabia Nazir,Dera Ismail Khan,Retail,Social,2024-09-18
+CUST-0180,Hira Hussain,Haripur,Retail,Referral,2024-10-13
+CUST-0181,Iqra Aslam,Peshawar,Retail,Promo Campaign,2024-10-08
+CUST-0182,Hira Shah,Abbottabad,Retail,Social,2024-10-09
+CUST-0183,Hassan Shah,Bannu,Retail,Organic,2024-09-26
+CUST-0184,Rabia Hussain,Dera Ismail Khan,Retail,Promo Campaign,2024-10-06
+CUST-0185,Ayesha Aziz,Kohat,Retail,Organic,2024-09-25
+CUST-0186,Ahmed Iqbal,Bannu,Retail,Organic,2024-10-08
+CUST-0187,Hassan Malik,Swat,Retail,Organic,2024-10-25
+CUST-0188,Ali Raza,Dera Ismail Khan,Retail,Organic,2024-10-15
+CUST-0189,Shazia Aslam,Mardan,Retail,Organic,2024-09-28
+CUST-0190,Iqra Farooq,Kohat,Retail,Social,2024-10-06
+CUST-0191,Tariq Shah,Dera Ismail Khan,Retail,Organic,2024-09-12
+CUST-0192,Khalid Malik,Swat,Retail,Paid Search,2024-09-20
+CUST-0193,Noor Farooq,Bannu,Retail,Social,2024-10-15
+CUST-0194,Tariq Shah,Abbottabad,Retail,Paid Search,2024-10-06
+CUST-0195,Ali Ali,Dera Ismail Khan,Retail,Referral,2024-10-10
+CUST-0196,Tariq Farooq,Mardan,Retail,Organic,2024-10-26
+CUST-0197,Ahmed Farooq,Mardan,Retail,Organic,2024-10-11
+CUST-0198,Maryam Farooq,Haripur,Retail,Paid Search,2024-10-11
+CUST-0199,Sana Iqbal,Dera Ismail Khan,Retail,Referral,2024-10-02
+CUST-0200,Rabia Rehman,Swat,Retail,Organic,2024-10-17
+CUST-0201,Omar Aslam,Kohat,Retail,Social,2024-09-28
+CUST-0202,Shahid Aziz,Haripur,Retail,Organic,2024-10-24
+CUST-0203,Ayesha Aslam,Abbottabad,Retail,Social,2024-10-26
+CUST-0204,Hamza Hussain,Abbottabad,Retail,Social,2024-10-08
+CUST-0205,Hira Farooq,Peshawar,Retail,Organic,2024-10-11
+CUST-0206,Bilal Ali,Mardan,Retail,Organic,2024-10-09
+CUST-0207,Adnan Iqbal,Mardan,Retail,Organic,2024-10-08
+CUST-0208,Omar Khan,Swat,Retail,Organic,2024-09-27
+CUST-0209,Omar Aslam,Mardan,Retail,Paid Search,2024-09-15
+CUST-0210,Adnan Farooq,Peshawar,Retail,Social,2024-09-18
+CUST-0211,Imran Ahmad,Swat,Retail,Paid Search,2024-09-30
+CUST-0212,Rabia Ali,Abbottabad,Retail,Social,2024-10-09
+CUST-0213,Usman Nazir,Haripur,Retail,Paid Search,2024-09-27
+CUST-0214,Zainab Iqbal,Mardan,Retail,Social,2024-09-10
+CUST-0215,Khalid Rehman,Kohat,Wholesale,Organic,2024-10-08
+CUST-0216,Khalid Ali,Kohat,Retail,Social,2024-10-17
+CUST-0217,Adnan Yousaf,Peshawar,Retail,Organic,2024-10-20
+CUST-0218,Tariq Iqbal,Peshawar,Retail,Referral,2024-09-24
+CUST-0219,Omar Aslam,Kohat,Retail,Social,2024-10-06
+CUST-0220,Ayesha Malik,Swat,Retail,Referral,2024-10-11
+CUST-0221,Noor Hussain,Kohat,Retail,Referral,2024-09-30
+CUST-0222,Fatima Hussain,Peshawar,Retail,Organic,2024-10-22
+CUST-0223,Fatima Aslam,Bannu,Retail,Organic,2024-10-08
+CUST-0224,Hamza Aziz,Abbottabad,Retail,Social,2024-09-26
+CUST-0225,Ahmed Hussain,Dera Ismail Khan,Retail,Promo Campaign,2024-10-03
+CUST-0226,Maryam Yousaf,Swat,Retail,Promo Campaign,2024-09-26
+CUST-0227,Zainab Aziz,Swat,Retail,Organic,2024-10-16
+CUST-0228,Ali Rehman,Haripur,Retail,Promo Campaign,2024-10-21
+CUST-0229,Bilal Khan,Swat,Retail,Organic,2024-10-07
+CUST-0230,Ahmed Khan,Haripur,Retail,Paid Search,2024-10-02
+CUST-0231,Sana Iqbal,Peshawar,Retail,Organic,2024-10-12
+CUST-0232,Saima Nazir,Swat,Retail,Social,2024-10-19
+CUST-0233,Usman Iqbal,Dera Ismail Khan,Retail,Organic,2024-10-23
+CUST-0234,Shazia Malik,Kohat,Retail,Organic,2024-11-09
+CUST-0235,Hira Khan,Haripur,Retail,Organic,2024-11-01
+CUST-0236,Noor Nazir,Swat,Retail,Organic,2024-11-22
+CUST-0237,Imran Farooq,Peshawar,Retail,Paid Search,2024-11-17
+CUST-0238,Mahnoor Aziz,Abbottabad,Retail,Organic,2024-11-03
+CUST-0239,Waqas Iqbal,Dera Ismail Khan,Retail,Social,2024-11-11
+CUST-0240,Khalid Aziz,Haripur,Retail,Social,2024-10-28
+CUST-0241,Hassan Khan,Haripur,Retail,Social,2024-11-22
+CUST-0242,Hira Ahmad,Bannu,Retail,Social,2024-11-22
+CUST-0243,Shahid Nazir,Mardan,Retail,Organic,2024-11-02
+CUST-0244,Adnan Khan,Swat,Retail,Organic,2024-11-06
+CUST-0245,Zainab Ali,Bannu,Retail,Organic,2024-11-27
+CUST-0246,Ali Yousaf,Bannu,Retail,Paid Search,2024-11-18
+CUST-0247,Fatima Ahmad,Abbottabad,Retail,Referral,2024-10-23
+CUST-0248,Bilal Aslam,Dera Ismail Khan,Retail,Referral,2024-10-14
+CUST-0249,Iqra Farooq,Haripur,Retail,Referral,2024-11-05
+CUST-0250,Tariq Aziz,Haripur,Retail,Paid Search,2024-11-06
+CUST-0251,Zainab Aslam,Swat,Retail,Organic,2024-11-19
+CUST-0252,Hira Ali,Kohat,Retail,Social,2024-11-09
+CUST-0253,Shazia Khan,Haripur,Retail,Social,2024-11-15
+CUST-0254,Ayesha Farooq,Dera Ismail Khan,Retail,Referral,2024-10-31
+CUST-0255,Noor Aslam,Abbottabad,Retail,Promo Campaign,2024-11-20
+CUST-0256,Noor Malik,Kohat,Retail,Social,2024-11-05
+CUST-0257,Zainab Aziz,Haripur,Retail,Social,2024-10-29
+CUST-0258,Saima Aslam,Mardan,Retail,Paid Search,2024-11-03
+CUST-0259,Khalid Iqbal,Kohat,Retail,Referral,2024-10-31
+CUST-0260,Adnan Khan,Abbottabad,Retail,Paid Search,2024-10-23
+CUST-0261,Waqas Farooq,Dera Ismail Khan,Retail,Social,2024-11-21
+CUST-0262,Hassan Malik,Bannu,Retail,Referral,2024-11-03
+CUST-0263,Shahid Ahmad,Bannu,Retail,Organic,2024-11-28
+CUST-0264,Waqas Farooq,Bannu,Retail,Social,2024-11-09
+CUST-0265,Ayesha Aziz,Kohat,Retail,Referral,2024-11-06
+CUST-0266,Ayesha Ahmad,Mardan,Retail,Organic,2024-10-27
+CUST-0267,Usman Raza,Peshawar,Retail,Paid Search,2024-11-22
+CUST-0268,Usman Aziz,Peshawar,Retail,Paid Search,2024-10-31
+CUST-0269,Fatima Aslam,Bannu,Retail,Referral,2024-11-10
+CUST-0270,Rabia Nazir,Kohat,Retail,Social,2024-11-16
+CUST-0271,Ali Yousaf,Bannu,Retail,Referral,2024-10-26
+CUST-0272,Saima Nazir,Abbottabad,Retail,Social,2024-11-12
+CUST-0273,Iqra Farooq,Bannu,Retail,Organic,2024-11-07
+CUST-0274,Tariq Yousaf,Abbottabad,Retail,Organic,2024-10-31
+CUST-0275,Tariq Iqbal,Abbottabad,Retail,Referral,2024-11-12
+CUST-0276,Saima Malik,Peshawar,Retail,Social,2024-10-19
+CUST-0277,Hamza Hussain,Kohat,Retail,Paid Search,2024-10-25
+CUST-0278,Mahnoor Nazir,Mardan,Retail,Referral,2024-10-31
+CUST-0279,Maryam Raza,Dera Ismail Khan,Retail,Organic,2024-11-10
+CUST-0280,Hassan Raza,Peshawar,Retail,Paid Search,2024-11-08
+CUST-0281,Bilal Shah,Peshawar,Retail,Referral,2024-11-04
+CUST-0282,Hamza Aziz,Peshawar,Retail,Referral,2024-11-21
+CUST-0283,Mahnoor Khan,Abbottabad,Retail,Organic,2024-11-28
+CUST-0284,Maryam Aziz,Swat,Retail,Paid Search,2024-10-28
+CUST-0285,Zainab Khan,Haripur,Retail,Social,2024-11-04
+CUST-0286,Hamza Raza,Kohat,Retail,Paid Search,2024-11-07
+CUST-0287,Rabia Ali,Bannu,Retail,Referral,2024-11-07
+CUST-0288,Ayesha Malik,Haripur,Retail,Paid Search,2024-10-26
+CUST-0289,Maryam Nazir,Mardan,Retail,Social,2024-10-24
+CUST-0290,Bilal Aziz,Haripur,Retail,Paid Search,2024-11-01
+CUST-0291,Waqas Shah,Kohat,Retail,Paid Search,2024-11-17
+CUST-0292,Ahmed Shah,Bannu,Retail,Paid Search,2024-11-03
+CUST-0293,Usman Raza,Swat,Retail,Referral,2024-11-04
+CUST-0294,Mahnoor Raza,Mardan,Retail,Paid Search,2024-10-28
+CUST-0295,Iqra Raza,Dera Ismail Khan,Retail,Organic,2024-10-28
+CUST-0296,Rabia Rehman,Mardan,Retail,Organic,2024-12-18
+CUST-0297,Hassan Iqbal,Haripur,Retail,Social,2024-12-08
+CUST-0298,Bilal Hussain,Haripur,Retail,Social,2024-11-18
+CUST-0299,Hamza Malik,Mardan,Wholesale,Promo Campaign,2024-12-23
+CUST-0300,Rabia Nazir,Bannu,Retail,Referral,2024-12-09
+CUST-0301,Hira Khan,Dera Ismail Khan,Retail,Organic,2024-12-06
+CUST-0302,Ayesha Malik,Dera Ismail Khan,Retail,Paid Search,2024-11-28
+CUST-0303,Saima Ali,Dera Ismail Khan,Retail,Social,2024-11-28
+CUST-0304,Zainab Shah,Bannu,Retail,Referral,2024-12-16
+CUST-0305,Rabia Nazir,Bannu,Retail,Paid Search,2024-11-23
+CUST-0306,Tariq Hussain,Kohat,Retail,Referral,2024-12-18
+CUST-0307,Sana Shah,Kohat,Retail,Paid Search,2024-12-09
+CUST-0308,Khalid Khan,Abbottabad,Retail,Referral,2024-11-25
+CUST-0309,Fatima Nazir,Swat,Retail,Paid Search,2024-11-24
+CUST-0310,Iqra Khan,Mardan,Retail,Promo Campaign,2024-11-25
+CUST-0311,Hira Ali,Haripur,Retail,Social,2024-12-17
+CUST-0312,Iqra Iqbal,Haripur,Retail,Referral,2024-12-09
+CUST-0313,Tariq Farooq,Haripur,Retail,Organic,2024-11-17
+CUST-0314,Noor Ali,Swat,Retail,Social,2024-11-30
+CUST-0315,Hassan Rehman,Bannu,Retail,Social,2024-12-11
+CUST-0316,Ali Iqbal,Peshawar,Retail,Referral,2024-12-02
+CUST-0317,Maryam Hussain,Kohat,Retail,Social,2024-12-08
+CUST-0318,Zainab Aslam,Abbottabad,Retail,Promo Campaign,2024-12-06
+CUST-0319,Hassan Iqbal,Bannu,Retail,Paid Search,2024-12-10
+CUST-0320,Mahnoor Iqbal,Dera Ismail Khan,Retail,Paid Search,2024-11-24
+CUST-0321,Bilal Ali,Kohat,Retail,Social,2024-12-16
+CUST-0322,Mahnoor Iqbal,Haripur,Retail,Referral,2024-12-05
+CUST-0323,Imran Farooq,Abbottabad,Retail,Paid Search,2024-11-23
+CUST-0324,Rabia Raza,Haripur,Retail,Organic,2024-11-26
+CUST-0325,Rabia Ali,Dera Ismail Khan,Retail,Referral,2024-11-20
+CUST-0326,Bilal Khan,Swat,Retail,Paid Search,2024-12-10
+CUST-0327,Zainab Nazir,Bannu,Retail,Organic,2024-12-18
+CUST-0328,Omar Nazir,Abbottabad,Retail,Organic,2024-12-02
+CUST-0329,Khalid Rehman,Haripur,Retail,Promo Campaign,2024-11-24
+CUST-0330,Omar Shah,Dera Ismail Khan,Retail,Paid Search,2024-12-20
+CUST-0331,Ahmed Raza,Mardan,Retail,Organic,2024-12-19
+CUST-0332,Usman Aziz,Mardan,Retail,Paid Search,2024-11-14
+CUST-0333,Usman Ahmad,Abbottabad,Retail,Paid Search,2024-12-16
+CUST-0334,Shahid Rehman,Swat,Retail,Organic,2024-11-13
+CUST-0335,Hira Shah,Bannu,Retail,Social,2024-11-24
+CUST-0336,Iqra Rehman,Dera Ismail Khan,Wholesale,Organic,2024-12-04
+CUST-0337,Waqas Aslam,Swat,Retail,Promo Campaign,2024-11-20
+CUST-0338,Waqas Aziz,Mardan,Retail,Referral,2024-12-20
+CUST-0339,Rabia Rehman,Abbottabad,Retail,Paid Search,2024-12-03
+CUST-0340,Sana Aslam,Bannu,Retail,Promo Campaign,2024-12-23
+CUST-0341,Ali Ahmad,Kohat,Retail,Paid Search,2024-11-26
+CUST-0342,Waqas Malik,Mardan,Retail,Organic,2024-12-06
+CUST-0343,Hamza Yousaf,Mardan,Retail,Social,2024-12-03
+CUST-0344,Mahnoor Farooq,Dera Ismail Khan,Retail,Social,2024-12-09
+CUST-0345,Adnan Shah,Bannu,Retail,Referral,2024-12-05
+CUST-0346,Tariq Rehman,Bannu,Retail,Referral,2024-11-12
+CUST-0347,Mahnoor Ahmad,Bannu,Retail,Referral,2024-11-22
+CUST-0348,Waqas Iqbal,Kohat,Retail,Referral,2024-12-13
+CUST-0349,Maryam Aslam,Kohat,Retail,Organic,2024-11-20
+CUST-0350,Hira Yousaf,Kohat,Retail,Organic,2024-12-09
+CUST-0351,Fatima Khan,Haripur,Retail,Organic,2024-12-07
+CUST-0352,Bilal Rehman,Bannu,Retail,Referral,2024-11-28
+CUST-0353,Sana Aslam,Abbottabad,Retail,Referral,2024-12-18
+CUST-0354,Noor Hussain,Peshawar,Retail,Referral,2024-11-23
+CUST-0355,Ayesha Malik,Swat,Retail,Referral,2024-12-25
+CUST-0356,Ayesha Farooq,Dera Ismail Khan,Retail,Paid Search,2024-12-18
+CUST-0357,Hassan Aziz,Kohat,Retail,Organic,2024-12-25
+CUST-0358,Saima Raza,Peshawar,Retail,Paid Search,2024-12-02
+CUST-0359,Usman Khan,Abbottabad,Retail,Referral,2024-11-17
+CUST-0360,Ahmed Raza,Haripur,Retail,Paid Search,2024-11-24
+CUST-0361,Fatima Aziz,Bannu,Retail,Paid Search,2024-12-21
+CUST-0362,Ahmed Malik,Swat,Retail,Referral,2024-11-18
+CUST-0363,Usman Aslam,Abbottabad,Retail,Social,2024-12-25
+CUST-0364,Usman Malik,Mardan,Retail,Referral,2025-01-21
+CUST-0365,Ali Raza,Dera Ismail Khan,Retail,Paid Search,2025-01-19
+CUST-0366,Noor Aslam,Dera Ismail Khan,Retail,Social,2025-01-10
+CUST-0367,Ali Khan,Bannu,Retail,Referral,2025-01-16
+CUST-0368,Noor Aziz,Bannu,Retail,Organic,2025-01-06
+CUST-0369,Tariq Nazir,Mardan,Retail,Organic,2025-01-08
+CUST-0370,Ayesha Ali,Haripur,Retail,Paid Search,2025-01-19
+CUST-0371,Fatima Aslam,Peshawar,Retail,Referral,2025-01-02
+CUST-0372,Noor Malik,Peshawar,Retail,Social,2025-01-23
+CUST-0373,Fatima Aslam,Haripur,Retail,Paid Search,2025-01-01
+CUST-0374,Zainab Iqbal,Bannu,Retail,Organic,2024-12-20
+CUST-0375,Usman Ali,Peshawar,Retail,Paid Search,2025-01-03
+CUST-0376,Imran Aziz,Peshawar,Retail,Referral,2024-12-20
+CUST-0377,Bilal Yousaf,Abbottabad,Retail,Referral,2025-01-12
+CUST-0378,Imran Hussain,Bannu,Retail,Paid Search,2025-01-11
+CUST-0379,Ali Ahmad,Haripur,Retail,Social,2024-12-22
+CUST-0380,Ayesha Yousaf,Dera Ismail Khan,Retail,Organic,2024-12-31
+CUST-0381,Iqra Iqbal,Haripur,Retail,Referral,2024-12-31
+CUST-0382,Ahmed Ali,Swat,Retail,Organic,2025-01-10
+CUST-0383,Usman Yousaf,Abbottabad,Retail,Referral,2024-12-15
+CUST-0384,Iqra Ali,Abbottabad,Retail,Paid Search,2025-01-12
+CUST-0385,Ahmed Ahmad,Bannu,Retail,Social,2025-01-05
+CUST-0386,Usman Khan,Peshawar,Retail,Organic,2024-12-25
+CUST-0387,Ayesha Aziz,Kohat,Retail,Promo Campaign,2024-12-22
+CUST-0388,Iqra Khan,Swat,Retail,Paid Search,2025-01-17
+CUST-0389,Ahmed Malik,Haripur,Retail,Social,2024-12-26
+CUST-0390,Shahid Rehman,Haripur,Retail,Promo Campaign,2025-01-06
+CUST-0391,Hassan Rehman,Mardan,Retail,Organic,2025-01-09
+CUST-0392,Hamza Khan,Kohat,Retail,Organic,2025-01-08
+CUST-0393,Tariq Khan,Abbottabad,Retail,Promo Campaign,2024-12-22
+CUST-0394,Zainab Ali,Abbottabad,Retail,Paid Search,2025-01-14
+CUST-0395,Zainab Ali,Peshawar,Retail,Referral,2025-01-12
+CUST-0396,Hassan Nazir,Peshawar,Retail,Social,2025-01-01
+CUST-0397,Rabia Nazir,Haripur,Retail,Promo Campaign,2025-01-08
+CUST-0398,Iqra Ahmad,Haripur,Retail,Organic,2024-12-15
+CUST-0399,Sana Farooq,Abbottabad,Retail,Paid Search,2025-01-13
+CUST-0400,Bilal Iqbal,Dera Ismail Khan,Wholesale,Referral,2024-12-22
+CUST-0401,Shazia Ahmad,Bannu,Retail,Promo Campaign,2025-01-08
+CUST-0402,Hamza Aziz,Peshawar,Retail,Paid Search,2024-12-23
+CUST-0403,Ahmed Rehman,Bannu,Retail,Referral,2025-01-03
+CUST-0404,Waqas Ali,Haripur,Retail,Promo Campaign,2025-01-22
+CUST-0405,Ali Farooq,Mardan,Retail,Referral,2024-12-24
+CUST-0406,Maryam Yousaf,Swat,Retail,Organic,2024-12-28
+CUST-0407,Ahmed Yousaf,Abbottabad,Retail,Referral,2025-01-12
+CUST-0408,Ali Aziz,Kohat,Retail,Social,2024-12-24
+CUST-0409,Omar Khan,Abbottabad,Retail,Organic,2024-12-31
+CUST-0410,Shazia Rehman,Abbottabad,Retail,Organic,2025-01-15
+CUST-0411,Ahmed Ali,Haripur,Retail,Paid Search,2024-12-22
+CUST-0412,Hamza Malik,Swat,Retail,Organic,2025-01-16
+CUST-0413,Rabia Malik,Kohat,Retail,Referral,2025-01-01
+CUST-0414,Omar Khan,Haripur,Retail,Referral,2025-01-20
+CUST-0415,Usman Farooq,Haripur,Retail,Social,2025-01-09
+CUST-0416,Mahnoor Shah,Swat,Retail,Social,2025-01-01
+CUST-0417,Khalid Aziz,Mardan,Retail,Paid Search,2025-01-02
+CUST-0418,Bilal Khan,Bannu,Retail,Social,2024-12-28
+CUST-0419,Saima Hussain,Dera Ismail Khan,Retail,Social,2025-01-16
+CUST-0420,Noor Raza,Dera Ismail Khan,Retail,Social,2024-12-26
+CUST-0421,Hassan Farooq,Mardan,Retail,Organic,2025-01-08
+CUST-0422,Saima Farooq,Haripur,Retail,Paid Search,2025-01-15
+CUST-0423,Maryam Iqbal,Peshawar,Retail,Promo Campaign,2025-01-25
+CUST-0424,Iqra Aziz,Haripur,Retail,Social,2025-01-08
+CUST-0425,Ahmed Iqbal,Abbottabad,Retail,Social,2025-01-11
+CUST-0426,Usman Ahmad,Bannu,Retail,Referral,2025-01-19
+CUST-0427,Ayesha Ali,Haripur,Retail,Referral,2024-12-26
+CUST-0428,Sana Shah,Kohat,Retail,Referral,2025-01-14
+CUST-0429,Shazia Shah,Abbottabad,Retail,Organic,2024-12-17
+CUST-0430,Saima Iqbal,Haripur,Retail,Paid Search,2025-01-04
+CUST-0431,Iqra Aziz,Mardan,Retail,Paid Search,2025-02-15
+CUST-0432,Shahid Aslam,Swat,Retail,Referral,2025-02-05
+CUST-0433,Tariq Raza,Peshawar,Retail,Organic,2025-01-25
+CUST-0434,Hira Nazir,Peshawar,Retail,Organic,2025-02-18
+CUST-0435,Hira Malik,Bannu,Retail,Organic,2025-02-02
+CUST-0436,Maryam Malik,Mardan,Retail,Paid Search,2025-02-04
+CUST-0437,Mahnoor Yousaf,Abbottabad,Retail,Referral,2025-02-02
+CUST-0438,Tariq Raza,Mardan,Wholesale,Organic,2025-01-30
+CUST-0439,Tariq Farooq,Kohat,Retail,Paid Search,2025-01-27
+CUST-0440,Ali Ahmad,Mardan,Retail,Promo Campaign,2025-02-15
+CUST-0441,Maryam Khan,Haripur,Retail,Paid Search,2025-02-04
+CUST-0442,Ali Farooq,Dera Ismail Khan,Retail,Organic,2025-02-06
+CUST-0443,Ali Aslam,Abbottabad,Retail,Paid Search,2025-02-05
+CUST-0444,Mahnoor Iqbal,Haripur,Retail,Organic,2025-02-27
+CUST-0445,Rabia Yousaf,Dera Ismail Khan,Retail,Social,2025-01-30
+CUST-0446,Sana Nazir,Kohat,Retail,Paid Search,2025-02-01
+CUST-0447,Mahnoor Yousaf,Kohat,Retail,Paid Search,2025-02-03
+CUST-0448,Khalid Raza,Haripur,Retail,Organic,2025-02-23
+CUST-0449,Mahnoor Ali,Kohat,Retail,Referral,2025-02-16
+CUST-0450,Zainab Malik,Peshawar,Retail,Organic,2025-02-19
+CUST-0451,Tariq Hussain,Kohat,Retail,Organic,2025-02-12
+CUST-0452,Shahid Rehman,Haripur,Retail,Referral,2025-02-20
+CUST-0453,Omar Rehman,Abbottabad,Retail,Social,2025-02-22
+CUST-0454,Tariq Malik,Mardan,Retail,Social,2025-02-01
+CUST-0455,Shazia Shah,Abbottabad,Retail,Referral,2025-02-06
+CUST-0456,Usman Farooq,Mardan,Retail,Referral,2025-02-08
+CUST-0457,Hira Raza,Peshawar,Wholesale,Paid Search,2025-01-15
+CUST-0458,Tariq Hussain,Mardan,Retail,Social,2025-02-01
+CUST-0459,Hamza Rehman,Kohat,Retail,Paid Search,2025-02-05
+CUST-0460,Ahmed Iqbal,Abbottabad,Retail,Referral,2025-02-08
+CUST-0461,Waqas Iqbal,Abbottabad,Retail,Organic,2025-02-11
+CUST-0462,Shazia Iqbal,Haripur,Retail,Organic,2025-02-10
+CUST-0463,Ayesha Farooq,Mardan,Retail,Social,2025-01-17
+CUST-0464,Shazia Iqbal,Mardan,Retail,Referral,2025-01-24
+CUST-0465,Iqra Ali,Bannu,Retail,Promo Campaign,2025-01-29
+CUST-0466,Hassan Rehman,Mardan,Retail,Referral,2025-02-24
+CUST-0467,Hamza Ali,Swat,Retail,Social,2025-02-07
+CUST-0468,Maryam Aslam,Dera Ismail Khan,Retail,Promo Campaign,2025-02-09
+CUST-0469,Saima Aziz,Kohat,Retail,Paid Search,2025-02-11
+CUST-0470,Mahnoor Aziz,Dera Ismail Khan,Retail,Organic,2025-01-22
+CUST-0471,Mahnoor Nazir,Haripur,Retail,Paid Search,2025-01-19
+CUST-0472,Zainab Raza,Peshawar,Retail,Paid Search,2025-01-16
+CUST-0473,Noor Hussain,Dera Ismail Khan,Retail,Organic,2025-02-06
+CUST-0474,Hamza Iqbal,Peshawar,Retail,Paid Search,2025-02-16
+CUST-0475,Hamza Iqbal,Dera Ismail Khan,Retail,Social,2025-02-17
+CUST-0476,Saima Ali,Swat,Retail,Organic,2025-01-25
+CUST-0477,Khalid Yousaf,Haripur,Retail,Referral,2025-01-19
+CUST-0478,Maryam Raza,Kohat,Retail,Paid Search,2025-02-05
+CUST-0479,Ali Rehman,Peshawar,Retail,Social,2025-02-12
+CUST-0480,Hassan Farooq,Haripur,Retail,Paid Search,2025-02-06
+CUST-0481,Omar Aziz,Mardan,Retail,Promo Campaign,2025-02-19
+CUST-0482,Ahmed Ali,Haripur,Retail,Paid Search,2025-01-29
+CUST-0483,Saima Hussain,Abbottabad,Retail,Referral,2025-01-31
+CUST-0484,Khalid Yousaf,Dera Ismail Khan,Retail,Social,2025-02-01
+CUST-0485,Hassan Rehman,Abbottabad,Retail,Referral,2025-02-20
+CUST-0486,Adnan Nazir,Abbottabad,Retail,Paid Search,2025-02-08
+CUST-0487,Waqas Iqbal,Dera Ismail Khan,Wholesale,Social,2025-02-01
+CUST-0488,Saima Nazir,Dera Ismail Khan,Retail,Organic,2025-02-15
+CUST-0489,Ayesha Aziz,Mardan,Retail,Organic,2025-02-02
+CUST-0490,Omar Yousaf,Kohat,Retail,Referral,2025-01-31
+CUST-0491,Zainab Iqbal,Kohat,Retail,Organic,2025-01-31
+CUST-0492,Ayesha Ali,Abbottabad,Retail,Social,2025-02-10
+CUST-0493,Noor Rehman,Haripur,Retail,Paid Search,2025-02-14
+CUST-0494,Mahnoor Farooq,Bannu,Retail,Social,2025-02-03
+CUST-0495,Ayesha Khan,Bannu,Retail,Paid Search,2025-02-19
+CUST-0496,Hira Nazir,Haripur,Retail,Social,2025-01-24
+CUST-0497,Noor Ahmad,Mardan,Retail,Promo Campaign,2025-02-10
+CUST-0498,Khalid Ahmad,Mardan,Retail,Referral,2025-02-11
+CUST-0499,Tariq Ali,Haripur,Retail,Paid Search,2025-02-12
+CUST-0500,Saima Aziz,Dera Ismail Khan,Wholesale,Promo Campaign,2025-02-15
+CUST-0501,Hassan Aslam,Bannu,Wholesale,Referral,2025-01-30
+CUST-0502,Tariq Nazir,Haripur,Retail,Organic,2025-02-07
+CUST-0503,Ahmed Ahmad,Haripur,Retail,Promo Campaign,2025-01-25
+CUST-0504,Shahid Ali,Abbottabad,Retail,Organic,2025-01-30
+CUST-0505,Tariq Shah,Bannu,Retail,Promo Campaign,2025-03-15
+CUST-0506,Noor Nazir,Peshawar,Retail,Social,2025-03-23
+CUST-0507,Maryam Nazir,Dera Ismail Khan,Retail,Promo Campaign,2025-03-07
+CUST-0508,Maryam Yousaf,Swat,Retail,Paid Search,2025-03-08
+CUST-0509,Shazia Shah,Dera Ismail Khan,Retail,Promo Campaign,2025-03-05
+CUST-0510,Zainab Ali,Abbottabad,Retail,Promo Campaign,2025-03-02
+CUST-0511,Bilal Shah,Mardan,Retail,Promo Campaign,2025-03-09
+CUST-0512,Rabia Aziz,Abbottabad,Retail,Promo Campaign,2025-02-18
+CUST-0513,Shazia Hussain,Dera Ismail Khan,Retail,Promo Campaign,2025-03-03
+CUST-0514,Shahid Nazir,Swat,Retail,Organic,2025-03-03
+CUST-0515,Ayesha Nazir,Mardan,Retail,Social,2025-03-18
+CUST-0516,Noor Hussain,Swat,Retail,Promo Campaign,2025-03-11
+CUST-0517,Shahid Malik,Dera Ismail Khan,Retail,Organic,2025-03-03
+CUST-0518,Maryam Hussain,Peshawar,Wholesale,Social,2025-03-14
+CUST-0519,Shahid Malik,Abbottabad,Retail,Organic,2025-03-05
+CUST-0520,Saima Ali,Swat,Retail,Paid Search,2025-02-27
+CUST-0521,Mahnoor Malik,Kohat,Retail,Social,2025-03-16
+CUST-0522,Tariq Malik,Bannu,Retail,Organic,2025-03-05
+CUST-0523,Ahmed Ahmad,Kohat,Retail,Social,2025-03-18
+CUST-0524,Maryam Khan,Abbottabad,Retail,Promo Campaign,2025-03-02
+CUST-0525,Waqas Hussain,Haripur,Retail,Paid Search,2025-03-03
+CUST-0526,Waqas Raza,Peshawar,Retail,Promo Campaign,2025-02-23
+CUST-0527,Rabia Raza,Swat,Retail,Promo Campaign,2025-03-21
+CUST-0528,Waqas Aslam,Dera Ismail Khan,Retail,Promo Campaign,2025-03-01
+CUST-0529,Ayesha Aslam,Haripur,Retail,Promo Campaign,2025-03-12
+CUST-0530,Omar Shah,Bannu,Retail,Promo Campaign,2025-03-11
+CUST-0531,Imran Raza,Bannu,Retail,Paid Search,2025-03-13
+CUST-0532,Rabia Aslam,Bannu,Retail,Promo Campaign,2025-03-10
+CUST-0533,Hassan Hussain,Swat,Wholesale,Referral,2025-02-26
+CUST-0534,Adnan Rehman,Abbottabad,Retail,Promo Campaign,2025-02-26
+CUST-0535,Adnan Yousaf,Mardan,Retail,Promo Campaign,2025-03-27
+CUST-0536,Hassan Malik,Abbottabad,Retail,Social,2025-03-10
+CUST-0537,Omar Aslam,Bannu,Retail,Promo Campaign,2025-02-23
+CUST-0538,Saima Hussain,Abbottabad,Retail,Promo Campaign,2025-03-13
+CUST-0539,Maryam Hussain,Swat,Retail,Social,2025-03-12
+CUST-0540,Imran Ali,Bannu,Retail,Promo Campaign,2025-02-22
+CUST-0541,Adnan Yousaf,Mardan,Retail,Social,2025-02-21
+CUST-0542,Bilal Malik,Swat,Retail,Promo Campaign,2025-03-09
+CUST-0543,Adnan Ahmad,Kohat,Retail,Organic,2025-03-07
+CUST-0544,Mahnoor Ali,Mardan,Retail,Promo Campaign,2025-03-21
+CUST-0545,Hira Hussain,Mardan,Retail,Referral,2025-03-04
+CUST-0546,Waqas Rehman,Bannu,Retail,Promo Campaign,2025-02-17
+CUST-0547,Rabia Nazir,Peshawar,Retail,Promo Campaign,2025-03-25
+CUST-0548,Ali Farooq,Peshawar,Retail,Social,2025-02-14
+CUST-0549,Maryam Aziz,Mardan,Retail,Promo Campaign,2025-03-06
+CUST-0550,Iqra Iqbal,Swat,Retail,Promo Campaign,2025-02-10
+CUST-0551,Saima Shah,Haripur,Retail,Promo Campaign,2025-03-03
+CUST-0552,Imran Malik,Dera Ismail Khan,Retail,Promo Campaign,2025-03-15
+CUST-0553,Maryam Iqbal,Mardan,Retail,Organic,2025-03-09
+CUST-0554,Iqra Yousaf,Abbottabad,Retail,Promo Campaign,2025-02-22
+CUST-0555,Adnan Rehman,Abbottabad,Retail,Promo Campaign,2025-03-12
+CUST-0556,Iqra Ahmad,Kohat,Retail,Referral,2025-02-18
+CUST-0557,Zainab Malik,Kohat,Retail,Paid Search,2025-03-01
+CUST-0558,Rabia Shah,Peshawar,Retail,Referral,2025-03-12
+CUST-0559,Hamza Nazir,Mardan,Retail,Promo Campaign,2025-03-12
+CUST-0560,Iqra Rehman,Swat,Wholesale,Promo Campaign,2025-02-13
+CUST-0561,Hira Ahmad,Kohat,Wholesale,Promo Campaign,2025-02-22
+CUST-0562,Mahnoor Yousaf,Kohat,Retail,Promo Campaign,2025-03-14
+CUST-0563,Imran Shah,Abbottabad,Retail,Promo Campaign,2025-02-26
+CUST-0564,Shahid Ahmad,Kohat,Retail,Promo Campaign,2025-02-09
+CUST-0565,Shahid Aziz,Abbottabad,Retail,Paid Search,2025-02-26
+CUST-0566,Mahnoor Ali,Bannu,Retail,Social,2025-03-12
+CUST-0567,Zainab Shah,Kohat,Retail,Paid Search,2025-03-13
+CUST-0568,Hira Aslam,Bannu,Retail,Promo Campaign,2025-03-07
+CUST-0569,Iqra Malik,Abbottabad,Retail,Referral,2025-03-29
+CUST-0570,Fatima Hussain,Mardan,Retail,Paid Search,2025-02-28
+CUST-0571,Maryam Hussain,Abbottabad,Retail,Promo Campaign,2025-03-18
+CUST-0572,Omar Ali,Kohat,Retail,Promo Campaign,2025-02-20
+CUST-0573,Iqra Farooq,Bannu,Retail,Promo Campaign,2025-03-03
+CUST-0574,Bilal Aziz,Peshawar,Wholesale,Promo Campaign,2025-03-10
+CUST-0575,Maryam Hussain,Dera Ismail Khan,Retail,Promo Campaign,2025-03-10
+CUST-0576,Khalid Khan,Abbottabad,Retail,Promo Campaign,2025-03-05
+CUST-0577,Imran Ahmad,Peshawar,Retail,Social,2025-03-11
+CUST-0578,Zainab Yousaf,Dera Ismail Khan,Retail,Social,2025-02-20
+CUST-0579,Hassan Aziz,Swat,Retail,Promo Campaign,2025-02-24
+CUST-0580,Maryam Yousaf,Swat,Retail,Promo Campaign,2025-02-24
+CUST-0581,Maryam Nazir,Peshawar,Retail,Promo Campaign,2025-03-08
+CUST-0582,Fatima Rehman,Peshawar,Retail,Promo Campaign,2025-03-06
+CUST-0583,Saima Khan,Kohat,Retail,Promo Campaign,2025-02-23
+CUST-0584,Ali Shah,Haripur,Retail,Promo Campaign,2025-03-15
+CUST-0585,Ali Aziz,Mardan,Retail,Promo Campaign,2025-03-07
+CUST-0586,Noor Rehman,Swat,Retail,Promo Campaign,2025-03-18
+CUST-0587,Fatima Farooq,Abbottabad,Retail,Promo Campaign,2025-03-04
+CUST-0588,Noor Nazir,Haripur,Retail,Social,2025-03-06
+CUST-0589,Ali Rehman,Dera Ismail Khan,Retail,Social,2025-02-25
+CUST-0590,Iqra Nazir,Peshawar,Retail,Organic,2025-03-18
+CUST-0591,Shahid Nazir,Swat,Retail,Promo Campaign,2025-03-12
+CUST-0592,Noor Raza,Swat,Retail,Promo Campaign,2025-03-09
+CUST-0593,Ahmed Aslam,Dera Ismail Khan,Retail,Promo Campaign,2025-02-19
+CUST-0594,Hira Raza,Peshawar,Retail,Paid Search,2025-03-19
+CUST-0595,Ahmed Ahmad,Peshawar,Retail,Paid Search,2025-02-25
+CUST-0596,Mahnoor Rehman,Peshawar,Retail,Promo Campaign,2025-03-01
+CUST-0597,Usman Malik,Abbottabad,Retail,Referral,2025-02-28
+CUST-0598,Zainab Aziz,Bannu,Retail,Promo Campaign,2025-02-24
+CUST-0599,Sana Raza,Kohat,Retail,Referral,2025-03-17
+CUST-0600,Rabia Aslam,Dera Ismail Khan,Retail,Promo Campaign,2025-03-04
+CUST-0601,Adnan Aziz,Swat,Retail,Promo Campaign,2025-02-25
+CUST-0602,Omar Raza,Bannu,Retail,Promo Campaign,2025-02-27
+CUST-0603,Hira Ali,Haripur,Retail,Promo Campaign,2025-02-22
+CUST-0604,Ahmed Raza,Mardan,Retail,Promo Campaign,2025-03-13
+CUST-0605,Imran Iqbal,Swat,Retail,Referral,2025-03-17
+CUST-0606,Shazia Ahmad,Dera Ismail Khan,Retail,Organic,2025-03-11
+CUST-0607,Zainab Iqbal,Bannu,Retail,Promo Campaign,2025-03-30
+CUST-0608,Sana Nazir,Dera Ismail Khan,Retail,Promo Campaign,2025-03-09
+CUST-0609,Shazia Yousaf,Mardan,Retail,Referral,2025-03-13
+CUST-0610,Bilal Khan,Mardan,Retail,Promo Campaign,2025-02-11
+CUST-0611,Hassan Nazir,Kohat,Retail,Promo Campaign,2025-03-13
+CUST-0612,Ahmed Aslam,Dera Ismail Khan,Retail,Social,2025-02-21
+CUST-0613,Bilal Farooq,Haripur,Retail,Promo Campaign,2025-02-17
+CUST-0614,Mahnoor Malik,Swat,Retail,Promo Campaign,2025-03-11
+CUST-0615,Rabia Hussain,Haripur,Retail,Social,2025-03-24
+CUST-0616,Omar Aziz,Mardan,Retail,Organic,2025-03-05
+CUST-0617,Mahnoor Raza,Dera Ismail Khan,Retail,Promo Campaign,2025-03-16
+CUST-0618,Iqra Farooq,Bannu,Retail,Paid Search,2025-02-25
+CUST-0619,Saima Nazir,Mardan,Retail,Social,2025-02-12
+CUST-0620,Hira Yousaf,Dera Ismail Khan,Retail,Paid Search,2025-02-25
+CUST-0621,Shazia Aziz,Peshawar,Retail,Promo Campaign,2025-03-09
+CUST-0622,Iqra Nazir,Dera Ismail Khan,Retail,Paid Search,2025-02-26
+CUST-0623,Bilal Hussain,Abbottabad,Retail,Promo Campaign,2025-03-11
+CUST-0624,Saima Rehman,Mardan,Retail,Promo Campaign,2025-02-25
+CUST-0625,Iqra Aslam,Mardan,Retail,Promo Campaign,2025-02-26
+CUST-0626,Hira Malik,Kohat,Retail,Promo Campaign,2025-03-08
+CUST-0627,Noor Khan,Swat,Retail,Promo Campaign,2025-02-28
+CUST-0628,Khalid Ali,Swat,Retail,Social,2025-03-03
+CUST-0629,Hira Rehman,Swat,Retail,Organic,2025-02-24
+CUST-0630,Ali Raza,Kohat,Retail,Promo Campaign,2025-03-04
+CUST-0631,Imran Rehman,Mardan,Retail,Promo Campaign,2025-03-12
+CUST-0632,Usman Iqbal,Mardan,Retail,Social,2025-03-07
+CUST-0633,Rabia Iqbal,Haripur,Retail,Promo Campaign,2025-03-22
+CUST-0634,Waqas Hussain,Dera Ismail Khan,Retail,Promo Campaign,2025-02-16
+CUST-0635,Usman Yousaf,Mardan,Retail,Paid Search,2025-02-19
+CUST-0636,Bilal Hussain,Haripur,Wholesale,Promo Campaign,2025-02-19
+CUST-0637,Mahnoor Iqbal,Peshawar,Retail,Paid Search,2025-03-06
+CUST-0638,Fatima Yousaf,Swat,Retail,Referral,2025-02-26
+CUST-0639,Hamza Shah,Haripur,Retail,Promo Campaign,2025-03-11
+CUST-0640,Ahmed Khan,Kohat,Retail,Social,2025-03-01
+CUST-0641,Adnan Raza,Kohat,Retail,Paid Search,2025-03-07
+CUST-0642,Bilal Rehman,Abbottabad,Retail,Promo Campaign,2025-02-22
+CUST-0643,Shahid Nazir,Peshawar,Retail,Social,2025-03-10
+CUST-0644,Ahmed Farooq,Haripur,Retail,Promo Campaign,2025-03-09
+CUST-0645,Mahnoor Malik,Kohat,Retail,Promo Campaign,2025-03-05
+CUST-0646,Bilal Khan,Bannu,Retail,Social,2025-03-16
+CUST-0647,Noor Hussain,Peshawar,Retail,Paid Search,2025-03-12
+CUST-0648,Saima Aslam,Mardan,Retail,Promo Campaign,2025-03-22
+CUST-0649,Shazia Yousaf,Kohat,Retail,Promo Campaign,2025-02-16
+CUST-0650,Ahmed Iqbal,Peshawar,Retail,Promo Campaign,2025-03-11
+CUST-0651,Omar Nazir,Peshawar,Retail,Social,2025-03-11
+CUST-0652,Hira Aslam,Bannu,Retail,Promo Campaign,2025-03-20
+CUST-0653,Rabia Raza,Bannu,Retail,Promo Campaign,2025-03-05
+CUST-0654,Tariq Shah,Mardan,Retail,Promo Campaign,2025-03-22
+CUST-0655,Hamza Aziz,Kohat,Retail,Promo Campaign,2025-03-07
+CUST-0656,Usman Aziz,Haripur,Retail,Social,2025-03-04
+CUST-0657,Saima Nazir,Kohat,Retail,Social,2025-03-15
+CUST-0658,Hira Ahmad,Bannu,Retail,Promo Campaign,2025-03-02
+CUST-0659,Usman Ahmad,Peshawar,Retail,Promo Campaign,2025-03-09
+CUST-0660,Omar Raza,Dera Ismail Khan,Retail,Paid Search,2025-03-25
+CUST-0661,Shazia Ahmad,Bannu,Retail,Social,2025-03-18
+CUST-0662,Tariq Shah,Dera Ismail Khan,Retail,Promo Campaign,2025-03-13
+CUST-0663,Shahid Iqbal,Haripur,Retail,Promo Campaign,2025-02-18
+CUST-0664,Khalid Iqbal,Mardan,Retail,Promo Campaign,2025-02-11
+CUST-0665,Iqra Iqbal,Peshawar,Retail,Paid Search,2025-03-12
+CUST-0666,Adnan Rehman,Abbottabad,Retail,Referral,2025-02-19
+CUST-0667,Sana Yousaf,Swat,Retail,Paid Search,2025-02-18
+CUST-0668,Fatima Khan,Peshawar,Retail,Paid Search,2025-02-28
+CUST-0669,Mahnoor Malik,Peshawar,Retail,Organic,2025-03-17
+CUST-0670,Rabia Farooq,Kohat,Retail,Referral,2025-02-14
+CUST-0671,Maryam Malik,Peshawar,Retail,Promo Campaign,2025-02-15
+CUST-0672,Sana Raza,Haripur,Wholesale,Promo Campaign,2025-03-14
+CUST-0673,Saima Iqbal,Kohat,Retail,Social,2025-03-05
+CUST-0674,Zainab Farooq,Swat,Retail,Organic,2025-03-14
+CUST-0675,Hira Hussain,Peshawar,Retail,Promo Campaign,2025-02-27
+CUST-0676,Sana Rehman,Peshawar,Retail,Social,2025-03-02
+CUST-0677,Shahid Hussain,Mardan,Retail,Promo Campaign,2025-03-24
+CUST-0678,Iqra Rehman,Abbottabad,Retail,Promo Campaign,2025-03-13
+CUST-0679,Iqra Ahmad,Haripur,Retail,Referral,2025-04-16
+CUST-0680,Rabia Yousaf,Dera Ismail Khan,Retail,Social,2025-03-15
+CUST-0681,Mahnoor Raza,Swat,Retail,Paid Search,2025-04-07
+CUST-0682,Shahid Malik,Dera Ismail Khan,Retail,Organic,2025-03-27
+CUST-0683,Khalid Malik,Kohat,Retail,Promo Campaign,2025-04-21
+CUST-0684,Rabia Hussain,Abbottabad,Retail,Referral,2025-03-25
+CUST-0685,Ali Raza,Mardan,Retail,Promo Campaign,2025-04-14
+CUST-0686,Shahid Ahmad,Swat,Retail,Social,2025-03-19
+CUST-0687,Sana Ali,Mardan,Retail,Referral,2025-04-07
+CUST-0688,Waqas Ali,Peshawar,Retail,Paid Search,2025-04-07
+CUST-0689,Ayesha Aslam,Bannu,Retail,Referral,2025-03-13
+CUST-0690,Shahid Raza,Dera Ismail Khan,Retail,Paid Search,2025-03-25
+CUST-0691,Bilal Yousaf,Swat,Retail,Referral,2025-03-13
+CUST-0692,Omar Rehman,Dera Ismail Khan,Retail,Paid Search,2025-04-11
+CUST-0693,Omar Hussain,Mardan,Retail,Social,2025-04-12
+CUST-0694,Imran Malik,Kohat,Retail,Social,2025-03-29
+CUST-0695,Maryam Rehman,Mardan,Retail,Referral,2025-04-01
+CUST-0696,Ayesha Farooq,Peshawar,Retail,Paid Search,2025-04-02
+CUST-0697,Imran Yousaf,Kohat,Retail,Social,2025-03-23
+CUST-0698,Maryam Nazir,Dera Ismail Khan,Retail,Social,2025-04-26
+CUST-0699,Waqas Rehman,Swat,Retail,Referral,2025-04-07
+CUST-0700,Omar Ahmad,Haripur,Retail,Organic,2025-04-15
+CUST-0701,Waqas Khan,Peshawar,Retail,Referral,2025-04-20
+CUST-0702,Bilal Malik,Kohat,Retail,Promo Campaign,2025-03-21
+CUST-0703,Shahid Aziz,Dera Ismail Khan,Retail,Paid Search,2025-04-01
+CUST-0704,Ali Shah,Abbottabad,Retail,Paid Search,2025-04-06
+CUST-0705,Hira Iqbal,Dera Ismail Khan,Retail,Referral,2025-04-09
+CUST-0706,Usman Nazir,Peshawar,Retail,Paid Search,2025-04-08
+CUST-0707,Mahnoor Aslam,Kohat,Retail,Organic,2025-03-23
+CUST-0708,Mahnoor Iqbal,Abbottabad,Retail,Social,2025-04-07
+CUST-0709,Iqra Iqbal,Kohat,Retail,Organic,2025-03-27
+CUST-0710,Khalid Khan,Mardan,Retail,Promo Campaign,2025-03-27
+CUST-0711,Sana Shah,Mardan,Retail,Organic,2025-04-22
+CUST-0712,Imran Hussain,Peshawar,Retail,Paid Search,2025-03-21
+CUST-0713,Zainab Nazir,Peshawar,Retail,Social,2025-03-27
+CUST-0714,Imran Rehman,Abbottabad,Retail,Social,2025-03-26
+CUST-0715,Shahid Farooq,Swat,Retail,Organic,2025-04-03
+CUST-0716,Mahnoor Aslam,Mardan,Retail,Referral,2025-04-07
+CUST-0717,Shahid Yousaf,Abbottabad,Retail,Paid Search,2025-03-16
+CUST-0718,Noor Farooq,Peshawar,Retail,Paid Search,2025-04-19
+CUST-0719,Ali Raza,Mardan,Retail,Paid Search,2025-03-29
+CUST-0720,Imran Farooq,Swat,Retail,Paid Search,2025-04-07
+CUST-0721,Usman Khan,Abbottabad,Retail,Paid Search,2025-04-07
+CUST-0722,Iqra Yousaf,Kohat,Retail,Organic,2025-03-14
+CUST-0723,Hamza Rehman,Dera Ismail Khan,Retail,Promo Campaign,2025-03-30
+CUST-0724,Omar Ali,Dera Ismail Khan,Retail,Referral,2025-04-15
+CUST-0725,Ali Rehman,Kohat,Retail,Paid Search,2025-03-17
+CUST-0726,Tariq Khan,Swat,Retail,Promo Campaign,2025-03-27
+CUST-0727,Usman Shah,Peshawar,Retail,Organic,2025-04-03
+CUST-0728,Khalid Raza,Mardan,Retail,Paid Search,2025-04-09
+CUST-0729,Iqra Aziz,Kohat,Retail,Organic,2025-03-26
+CUST-0730,Ayesha Rehman,Swat,Retail,Paid Search,2025-03-31
+CUST-0731,Imran Malik,Abbottabad,Retail,Social,2025-03-28
+CUST-0732,Ahmed Aziz,Bannu,Retail,Organic,2025-04-29
+CUST-0733,Maryam Ahmad,Kohat,Retail,Social,2025-04-19
+CUST-0734,Iqra Shah,Kohat,Retail,Paid Search,2025-04-19
+CUST-0735,Fatima Malik,Mardan,Retail,Paid Search,2025-04-03
+CUST-0736,Tariq Ali,Abbottabad,Retail,Promo Campaign,2025-03-23
+CUST-0737,Ayesha Nazir,Bannu,Retail,Referral,2025-04-19
+CUST-0738,Sana Iqbal,Swat,Wholesale,Promo Campaign,2025-04-03
+CUST-0739,Hassan Shah,Mardan,Retail,Social,2025-03-15
+CUST-0740,Zainab Nazir,Dera Ismail Khan,Retail,Social,2025-03-29
+CUST-0741,Adnan Ali,Swat,Retail,Organic,2025-04-30
+CUST-0742,Ali Ahmad,Swat,Retail,Organic,2025-04-13
+CUST-0743,Hassan Ali,Abbottabad,Retail,Promo Campaign,2025-03-26
+CUST-0744,Saima Yousaf,Kohat,Wholesale,Paid Search,2025-04-17
+CUST-0745,Hassan Yousaf,Abbottabad,Retail,Paid Search,2025-03-30
+CUST-0746,Hira Ahmad,Abbottabad,Retail,Paid Search,2025-04-03
+CUST-0747,Imran Hussain,Bannu,Retail,Organic,2025-04-08
+CUST-0748,Maryam Yousaf,Haripur,Retail,Organic,2025-03-21
+CUST-0749,Bilal Shah,Swat,Retail,Organic,2025-04-18
+CUST-0750,Ahmed Aziz,Abbottabad,Retail,Organic,2025-03-19
+CUST-0751,Waqas Nazir,Mardan,Retail,Organic,2025-03-27
+CUST-0752,Waqas Nazir,Peshawar,Retail,Paid Search,2025-03-31
+CUST-0753,Hamza Aslam,Peshawar,Retail,Paid Search,2025-04-14
+CUST-0754,Usman Aziz,Swat,Retail,Paid Search,2025-04-01
+CUST-0755,Hamza Khan,Haripur,Retail,Paid Search,2025-03-23
+CUST-0756,Hassan Ali,Kohat,Retail,Organic,2025-03-29
+CUST-0757,Iqra Malik,Kohat,Retail,Paid Search,2025-04-08
+CUST-0758,Saima Iqbal,Bannu,Retail,Promo Campaign,2025-04-14
+CUST-0759,Usman Rehman,Mardan,Retail,Paid Search,2025-04-12
+CUST-0760,Waqas Yousaf,Haripur,Retail,Promo Campaign,2025-05-22
+CUST-0761,Omar Nazir,Bannu,Retail,Social,2025-05-05
+CUST-0762,Iqra Rehman,Kohat,Retail,Organic,2025-05-10
+CUST-0763,Shahid Hussain,Haripur,Retail,Promo Campaign,2025-05-12
+CUST-0764,Usman Hussain,Abbottabad,Retail,Organic,2025-05-26
+CUST-0765,Zainab Aslam,Dera Ismail Khan,Retail,Paid Search,2025-04-28
+CUST-0766,Imran Hussain,Abbottabad,Retail,Paid Search,2025-05-07
+CUST-0767,Hamza Aslam,Haripur,Retail,Paid Search,2025-04-26
+CUST-0768,Hira Aslam,Abbottabad,Retail,Organic,2025-05-10
+CUST-0769,Imran Ahmad,Mardan,Retail,Referral,2025-05-13
+CUST-0770,Sana Aslam,Peshawar,Retail,Paid Search,2025-04-23
+CUST-0771,Ayesha Aslam,Swat,Retail,Referral,2025-04-29
+CUST-0772,Bilal Rehman,Abbottabad,Retail,Organic,2025-05-14
+CUST-0773,Hassan Shah,Kohat,Retail,Paid Search,2025-05-07
+CUST-0774,Rabia Khan,Mardan,Retail,Organic,2025-04-22
+CUST-0775,Maryam Yousaf,Mardan,Retail,Paid Search,2025-05-07
+CUST-0776,Omar Khan,Dera Ismail Khan,Retail,Social,2025-05-26
+CUST-0777,Usman Aslam,Peshawar,Retail,Social,2025-04-19
+CUST-0778,Bilal Ahmad,Kohat,Retail,Paid Search,2025-05-20
+CUST-0779,Saima Aziz,Abbottabad,Retail,Social,2025-05-14
+CUST-0780,Sana Yousaf,Bannu,Retail,Referral,2025-05-01
+CUST-0781,Omar Malik,Mardan,Retail,Social,2025-04-22
+CUST-0782,Ahmed Yousaf,Peshawar,Retail,Paid Search,2025-05-22
+CUST-0783,Noor Ahmad,Peshawar,Retail,Organic,2025-04-26
+CUST-0784,Noor Malik,Abbottabad,Retail,Promo Campaign,2025-04-30
+CUST-0785,Shahid Iqbal,Bannu,Retail,Social,2025-05-04
+CUST-0786,Fatima Hussain,Dera Ismail Khan,Retail,Referral,2025-04-30
+CUST-0787,Khalid Farooq,Mardan,Retail,Promo Campaign,2025-05-08
+CUST-0788,Noor Hussain,Kohat,Retail,Paid Search,2025-04-30
+CUST-0789,Waqas Aslam,Mardan,Retail,Organic,2025-05-08
+CUST-0790,Maryam Ali,Dera Ismail Khan,Retail,Paid Search,2025-05-05
+CUST-0791,Adnan Hussain,Abbottabad,Retail,Social,2025-04-27
+CUST-0792,Khalid Ali,Kohat,Retail,Organic,2025-05-26
+CUST-0793,Hamza Raza,Swat,Retail,Paid Search,2025-04-27
+CUST-0794,Shazia Yousaf,Bannu,Retail,Referral,2025-05-11
+CUST-0795,Ali Raza,Bannu,Retail,Organic,2025-05-08
+CUST-0796,Hira Aslam,Bannu,Retail,Promo Campaign,2025-05-10
+CUST-0797,Waqas Khan,Peshawar,Retail,Social,2025-05-05
+CUST-0798,Hamza Farooq,Peshawar,Retail,Social,2025-04-28
+CUST-0799,Ali Raza,Bannu,Retail,Referral,2025-04-14
+CUST-0800,Mahnoor Rehman,Kohat,Retail,Referral,2025-05-12
+CUST-0801,Ahmed Raza,Haripur,Retail,Social,2025-04-29
+CUST-0802,Ali Aziz,Bannu,Retail,Referral,2025-05-12
+CUST-0803,Waqas Farooq,Peshawar,Retail,Social,2025-04-19
+CUST-0804,Waqas Farooq,Mardan,Retail,Social,2025-05-06
+CUST-0805,Khalid Shah,Mardan,Retail,Paid Search,2025-05-08
+CUST-0806,Bilal Ahmad,Bannu,Retail,Paid Search,2025-04-28
+CUST-0807,Iqra Rehman,Abbottabad,Retail,Promo Campaign,2025-04-25
+CUST-0808,Zainab Nazir,Kohat,Retail,Social,2025-05-09
+CUST-0809,Fatima Aziz,Peshawar,Retail,Social,2025-05-24
+CUST-0810,Waqas Hussain,Mardan,Retail,Referral,2025-04-30
+CUST-0811,Bilal Rehman,Bannu,Wholesale,Referral,2025-04-22
+CUST-0812,Rabia Raza,Dera Ismail Khan,Retail,Paid Search,2025-04-30
+CUST-0813,Iqra Aslam,Abbottabad,Retail,Referral,2025-05-10
+CUST-0814,Imran Malik,Abbottabad,Retail,Referral,2025-04-24
+CUST-0815,Sana Yousaf,Peshawar,Retail,Paid Search,2025-05-02
+CUST-0816,Omar Nazir,Abbottabad,Retail,Promo Campaign,2025-05-07
+CUST-0817,Adnan Yousaf,Mardan,Retail,Paid Search,2025-04-22
+CUST-0818,Waqas Shah,Haripur,Retail,Paid Search,2025-05-19
+CUST-0819,Usman Yousaf,Mardan,Retail,Organic,2025-05-18
+CUST-0820,Mahnoor Farooq,Kohat,Retail,Social,2025-05-18
+CUST-0821,Maryam Yousaf,Bannu,Retail,Paid Search,2025-05-20
+CUST-0822,Ayesha Khan,Mardan,Retail,Social,2025-05-05
+CUST-0823,Rabia Malik,Abbottabad,Retail,Paid Search,2025-05-03
+CUST-0824,Omar Nazir,Bannu,Retail,Social,2025-05-06
+CUST-0825,Fatima Ali,Haripur,Retail,Social,2025-04-26
+CUST-0826,Ayesha Raza,Haripur,Retail,Social,2025-04-19
+CUST-0827,Saima Hussain,Haripur,Retail,Promo Campaign,2025-05-08
+CUST-0828,Usman Ali,Dera Ismail Khan,Retail,Organic,2025-05-13
+CUST-0829,Maryam Nazir,Peshawar,Retail,Referral,2025-05-15
+CUST-0830,Mahnoor Ali,Peshawar,Retail,Organic,2025-05-15
+CUST-0831,Bilal Farooq,Kohat,Retail,Social,2025-05-25
+CUST-0832,Hassan Aslam,Mardan,Retail,Paid Search,2025-04-26
+CUST-0833,Noor Aziz,Bannu,Retail,Organic,2025-05-06
+CUST-0834,Ali Ali,Abbottabad,Retail,Paid Search,2025-04-30
+CUST-0835,Bilal Hussain,Peshawar,Retail,Organic,2025-05-15
+CUST-0836,Khalid Ali,Abbottabad,Retail,Social,2025-05-24
+CUST-0837,Rabia Shah,Bannu,Retail,Promo Campaign,2025-05-07
+CUST-0838,Imran Farooq,Dera Ismail Khan,Retail,Paid Search,2025-05-26
+CUST-0839,Fatima Aslam,Dera Ismail Khan,Retail,Organic,2025-05-01
+CUST-0840,Waqas Khan,Peshawar,Retail,Social,2025-04-24
+CUST-0841,Iqra Iqbal,Dera Ismail Khan,Retail,Organic,2025-05-07
+CUST-0842,Shahid Ali,Swat,Retail,Social,2025-06-02
+CUST-0843,Tariq Ali,Haripur,Retail,Referral,2025-06-18
+CUST-0844,Bilal Rehman,Haripur,Retail,Referral,2025-05-26
+CUST-0845,Fatima Aslam,Bannu,Retail,Social,2025-06-09
+CUST-0846,Ali Raza,Bannu,Retail,Referral,2025-05-18
+CUST-0847,Saima Hussain,Peshawar,Retail,Paid Search,2025-06-03
+CUST-0848,Tariq Iqbal,Dera Ismail Khan,Retail,Organic,2025-06-03
+CUST-0849,Hamza Aziz,Swat,Retail,Referral,2025-06-15
+CUST-0850,Imran Iqbal,Peshawar,Retail,Paid Search,2025-06-18
+CUST-0851,Rabia Malik,Haripur,Retail,Promo Campaign,2025-05-18
+CUST-0852,Zainab Rehman,Mardan,Retail,Organic,2025-06-13
+CUST-0853,Khalid Khan,Mardan,Retail,Organic,2025-05-25
+CUST-0854,Hira Raza,Abbottabad,Retail,Paid Search,2025-06-23
+CUST-0855,Tariq Iqbal,Bannu,Retail,Paid Search,2025-06-10
+CUST-0856,Usman Raza,Abbottabad,Retail,Promo Campaign,2025-06-03
+CUST-0857,Zainab Khan,Dera Ismail Khan,Retail,Paid Search,2025-06-08
+CUST-0858,Noor Shah,Peshawar,Wholesale,Organic,2025-06-10
+CUST-0859,Zainab Yousaf,Mardan,Retail,Paid Search,2025-05-30
+CUST-0860,Fatima Iqbal,Bannu,Retail,Referral,2025-06-15
+CUST-0861,Hassan Aziz,Mardan,Retail,Paid Search,2025-05-22
+CUST-0862,Iqra Raza,Bannu,Retail,Paid Search,2025-06-11
+CUST-0863,Mahnoor Aslam,Swat,Retail,Organic,2025-05-30
+CUST-0864,Hira Shah,Mardan,Retail,Referral,2025-05-27
+CUST-0865,Mahnoor Yousaf,Dera Ismail Khan,Retail,Social,2025-05-22
+CUST-0866,Imran Nazir,Haripur,Retail,Paid Search,2025-06-26
+CUST-0867,Hamza Nazir,Abbottabad,Retail,Organic,2025-06-23
+CUST-0868,Khalid Yousaf,Bannu,Retail,Paid Search,2025-06-03
+CUST-0869,Hassan Yousaf,Kohat,Retail,Social,2025-06-08
+CUST-0870,Maryam Yousaf,Swat,Retail,Social,2025-06-02
+CUST-0871,Zainab Nazir,Kohat,Retail,Paid Search,2025-06-09
+CUST-0872,Hassan Nazir,Mardan,Retail,Social,2025-05-11
+CUST-0873,Sana Aziz,Swat,Retail,Referral,2025-06-22
+CUST-0874,Khalid Raza,Mardan,Retail,Paid Search,2025-06-14
+CUST-0875,Imran Malik,Bannu,Retail,Referral,2025-06-11
+CUST-0876,Shahid Aziz,Abbottabad,Retail,Organic,2025-05-31
+CUST-0877,Hassan Shah,Peshawar,Retail,Referral,2025-06-16
+CUST-0878,Fatima Raza,Bannu,Retail,Paid Search,2025-05-19
+CUST-0879,Waqas Farooq,Haripur,Retail,Paid Search,2025-06-05
+CUST-0880,Waqas Iqbal,Bannu,Retail,Referral,2025-05-14
+CUST-0881,Noor Malik,Mardan,Retail,Organic,2025-06-04
+CUST-0882,Bilal Shah,Haripur,Retail,Referral,2025-06-04
+CUST-0883,Hamza Malik,Kohat,Retail,Referral,2025-06-02
+CUST-0884,Ahmed Farooq,Abbottabad,Retail,Promo Campaign,2025-05-30
+CUST-0885,Fatima Iqbal,Dera Ismail Khan,Retail,Social,2025-05-27
+CUST-0886,Fatima Raza,Peshawar,Retail,Paid Search,2025-06-11
+CUST-0887,Maryam Malik,Mardan,Retail,Paid Search,2025-05-21
+CUST-0888,Omar Aslam,Peshawar,Retail,Social,2025-06-01
+CUST-0889,Hassan Aslam,Kohat,Retail,Social,2025-05-28
+CUST-0890,Khalid Nazir,Abbottabad,Retail,Organic,2025-06-04
+CUST-0891,Waqas Shah,Peshawar,Retail,Social,2025-05-17
+CUST-0892,Usman Iqbal,Peshawar,Retail,Referral,2025-06-17
+CUST-0893,Bilal Khan,Kohat,Retail,Organic,2025-06-15
+CUST-0894,Maryam Malik,Dera Ismail Khan,Retail,Social,2025-06-29
+CUST-0895,Khalid Ali,Abbottabad,Retail,Social,2025-06-12
+CUST-0896,Shahid Rehman,Bannu,Retail,Paid Search,2025-06-05
+CUST-0897,Zainab Farooq,Peshawar,Retail,Promo Campaign,2025-05-28
+CUST-0898,Fatima Ali,Bannu,Retail,Organic,2025-06-19
+CUST-0899,Noor Khan,Haripur,Retail,Social,2025-06-15
+CUST-0900,Maryam Rehman,Peshawar,Retail,Paid Search,2025-05-18
+CUST-0901,Maryam Iqbal,Bannu,Retail,Social,2025-06-10
+CUST-0902,Maryam Malik,Mardan,Retail,Social,2025-06-04
+CUST-0903,Imran Yousaf,Bannu,Retail,Referral,2025-05-24
+CUST-0904,Ahmed Aslam,Mardan,Retail,Referral,2025-06-19
+CUST-0905,Rabia Ali,Haripur,Retail,Paid Search,2025-06-06
+CUST-0906,Zainab Aziz,Kohat,Retail,Social,2025-06-01
+CUST-0907,Usman Khan,Haripur,Retail,Organic,2025-06-11
+CUST-0908,Omar Ahmad,Peshawar,Retail,Paid Search,2025-05-30
+CUST-0909,Imran Iqbal,Haripur,Retail,Organic,2025-06-22
+CUST-0910,Rabia Rehman,Kohat,Retail,Referral,2025-06-16
+CUST-0911,Khalid Rehman,Abbottabad,Retail,Social,2025-05-25
+CUST-0912,Usman Ali,Mardan,Retail,Referral,2025-06-17
+CUST-0913,Adnan Farooq,Dera Ismail Khan,Retail,Organic,2025-06-09
+CUST-0914,Usman Shah,Peshawar,Retail,Organic,2025-05-21
+CUST-0915,Shazia Iqbal,Haripur,Retail,Paid Search,2025-06-17
+CUST-0916,Tariq Shah,Bannu,Retail,Organic,2025-06-08
+CUST-0917,Imran Iqbal,Swat,Retail,Referral,2025-06-27
+CUST-0918,Hamza Shah,Bannu,Retail,Paid Search,2025-06-02
+CUST-0919,Ayesha Nazir,Dera Ismail Khan,Retail,Social,2025-06-04
+CUST-0920,Iqra Yousaf,Swat,Retail,Organic,2025-05-22
+CUST-0921,Hassan Yousaf,Peshawar,Wholesale,Paid Search,2025-05-27
+CUST-0922,Sana Aziz,Bannu,Retail,Organic,2025-06-25
+CUST-0923,Shazia Aziz,Kohat,Retail,Organic,2025-06-06
+CUST-0924,Adnan Aslam,Mardan,Retail,Promo Campaign,2025-05-31
+CUST-0925,Hassan Aziz,Kohat,Retail,Paid Search,2025-06-18
+CUST-0926,Ahmed Nazir,Swat,Retail,Referral,2025-05-25
+CUST-0927,Usman Khan,Dera Ismail Khan,Retail,Social,2025-05-22
+CUST-0928,Noor Aziz,Peshawar,Retail,Social,2025-05-25
+CUST-0929,Shazia Iqbal,Dera Ismail Khan,Retail,Social,2025-06-12
+CUST-0930,Sana Aziz,Kohat,Retail,Paid Search,2025-06-17
+CUST-0931,Hira Farooq,Kohat,Retail,Organic,2025-06-23
+CUST-0932,Iqra Hussain,Dera Ismail Khan,Retail,Social,2025-07-15
+CUST-0933,Sana Aziz,Dera Ismail Khan,Retail,Referral,2025-07-16
+CUST-0934,Hamza Iqbal,Haripur,Retail,Promo Campaign,2025-06-14
+CUST-0935,Shazia Hussain,Swat,Retail,Referral,2025-07-15
+CUST-0936,Hamza Aslam,Kohat,Retail,Referral,2025-07-21
+CUST-0937,Ali Rehman,Swat,Retail,Paid Search,2025-07-09
+CUST-0938,Hassan Hussain,Kohat,Wholesale,Paid Search,2025-06-24
+CUST-0939,Rabia Rehman,Kohat,Retail,Social,2025-07-05
+CUST-0940,Omar Shah,Haripur,Retail,Referral,2025-07-10
+CUST-0941,Sana Raza,Swat,Retail,Organic,2025-07-19
+CUST-0942,Bilal Aslam,Swat,Retail,Paid Search,2025-07-06
+CUST-0943,Imran Aslam,Bannu,Retail,Organic,2025-07-11
+CUST-0944,Rabia Yousaf,Kohat,Retail,Paid Search,2025-07-01
+CUST-0945,Ahmed Malik,Swat,Retail,Referral,2025-07-22
+CUST-0946,Usman Farooq,Mardan,Retail,Promo Campaign,2025-07-13
+CUST-0947,Waqas Rehman,Haripur,Retail,Referral,2025-06-19
+CUST-0948,Hassan Ahmad,Dera Ismail Khan,Retail,Social,2025-07-20
+CUST-0949,Shahid Hussain,Abbottabad,Retail,Paid Search,2025-07-04
+CUST-0950,Saima Yousaf,Swat,Retail,Paid Search,2025-07-06
+CUST-0951,Hamza Shah,Dera Ismail Khan,Retail,Referral,2025-07-17
+CUST-0952,Ali Ali,Mardan,Retail,Referral,2025-07-12
+CUST-0953,Omar Farooq,Swat,Retail,Paid Search,2025-07-06
+CUST-0954,Ali Rehman,Swat,Retail,Organic,2025-07-06
+CUST-0955,Tariq Ahmad,Dera Ismail Khan,Retail,Social,2025-06-23
+CUST-0956,Ahmed Aziz,Haripur,Retail,Social,2025-07-29
+CUST-0957,Sana Aslam,Mardan,Retail,Paid Search,2025-07-21
+CUST-0958,Mahnoor Malik,Haripur,Retail,Paid Search,2025-06-27
+CUST-0959,Adnan Yousaf,Bannu,Retail,Social,2025-06-29
+CUST-0960,Shahid Malik,Mardan,Retail,Social,2025-07-09
+CUST-0961,Hamza Rehman,Kohat,Retail,Referral,2025-06-27
+CUST-0962,Ahmed Raza,Dera Ismail Khan,Retail,Promo Campaign,2025-07-04
+CUST-0963,Noor Rehman,Peshawar,Retail,Referral,2025-06-30
+CUST-0964,Sana Iqbal,Haripur,Retail,Social,2025-07-03
+CUST-0965,Khalid Hussain,Peshawar,Retail,Social,2025-07-01
+CUST-0966,Saima Nazir,Mardan,Retail,Organic,2025-07-10
+CUST-0967,Shahid Nazir,Haripur,Retail,Referral,2025-07-22
+CUST-0968,Imran Malik,Swat,Retail,Organic,2025-07-07
+CUST-0969,Tariq Hussain,Haripur,Retail,Referral,2025-06-28
+CUST-0970,Ali Rehman,Peshawar,Retail,Social,2025-07-02
+CUST-0971,Tariq Nazir,Bannu,Retail,Promo Campaign,2025-07-08
+CUST-0972,Imran Hussain,Mardan,Retail,Paid Search,2025-07-13
+CUST-0973,Zainab Hussain,Peshawar,Retail,Promo Campaign,2025-06-25
+CUST-0974,Noor Ahmad,Abbottabad,Retail,Social,2025-06-28
+CUST-0975,Khalid Farooq,Kohat,Retail,Promo Campaign,2025-07-22
+CUST-0976,Ahmed Malik,Swat,Retail,Social,2025-07-12
+CUST-0977,Iqra Iqbal,Swat,Retail,Organic,2025-07-18
+CUST-0978,Usman Ali,Abbottabad,Retail,Paid Search,2025-06-29
+CUST-0979,Shazia Raza,Bannu,Retail,Social,2025-07-22
+CUST-0980,Rabia Iqbal,Kohat,Retail,Paid Search,2025-07-01
+CUST-0981,Adnan Yousaf,Peshawar,Retail,Organic,2025-07-11
+CUST-0982,Imran Ali,Bannu,Retail,Social,2025-07-23
+CUST-0983,Maryam Khan,Mardan,Retail,Organic,2025-07-11
+CUST-0984,Rabia Hussain,Mardan,Retail,Referral,2025-06-17
+CUST-0985,Mahnoor Nazir,Swat,Retail,Paid Search,2025-07-14
+CUST-0986,Imran Hussain,Mardan,Retail,Promo Campaign,2025-07-06
+CUST-0987,Hassan Farooq,Abbottabad,Retail,Paid Search,2025-06-28
+CUST-0988,Mahnoor Yousaf,Swat,Retail,Social,2025-07-06
+CUST-0989,Usman Ali,Peshawar,Retail,Social,2025-07-14
+CUST-0990,Ayesha Aziz,Swat,Retail,Referral,2025-07-26
+CUST-0991,Fatima Rehman,Abbottabad,Retail,Organic,2025-07-08
+CUST-0992,Khalid Nazir,Abbottabad,Retail,Paid Search,2025-07-29
+CUST-0993,Zainab Iqbal,Abbottabad,Retail,Social,2025-07-09
+CUST-0994,Tariq Malik,Kohat,Retail,Organic,2025-07-23
+CUST-0995,Maryam Aslam,Mardan,Retail,Organic,2025-07-02
+CUST-0996,Hamza Khan,Kohat,Wholesale,Referral,2025-07-17
+CUST-0997,Shazia Farooq,Bannu,Retail,Paid Search,2025-06-29
+CUST-0998,Usman Iqbal,Haripur,Retail,Organic,2025-07-03
+CUST-0999,Waqas Khan,Kohat,Retail,Paid Search,2025-07-11
+CUST-1000,Sana Iqbal,Haripur,Retail,Paid Search,2025-07-12
+CUST-1001,Sana Ali,Swat,Retail,Organic,2025-07-07
+CUST-1002,Hamza Yousaf,Kohat,Retail,Paid Search,2025-07-06
+CUST-1003,Shazia Hussain,Abbottabad,Wholesale,Paid Search,2025-06-28
+CUST-1004,Ahmed Rehman,Haripur,Retail,Social,2025-07-23
+CUST-1005,Usman Aziz,Abbottabad,Retail,Referral,2025-07-25
+CUST-1006,Noor Aziz,Abbottabad,Retail,Referral,2025-07-07
+CUST-1007,Khalid Iqbal,Dera Ismail Khan,Retail,Promo Campaign,2025-06-29
+CUST-1008,Zainab Malik,Kohat,Retail,Organic,2025-07-27
+CUST-1009,Zainab Rehman,Abbottabad,Retail,Social,2025-07-12
+CUST-1010,Ali Nazir,Haripur,Retail,Paid Search,2025-06-22
+CUST-1011,Saima Iqbal,Mardan,Retail,Referral,2025-07-15
+CUST-1012,Imran Ali,Haripur,Retail,Referral,2025-06-12
+CUST-1013,Noor Hussain,Dera Ismail Khan,Retail,Social,2025-07-19
+CUST-1014,Waqas Nazir,Swat,Retail,Organic,2025-06-27
+CUST-1015,Shazia Malik,Mardan,Retail,Paid Search,2025-08-10
+CUST-1016,Maryam Farooq,Peshawar,Retail,Referral,2025-08-13
+CUST-1017,Khalid Aziz,Haripur,Retail,Referral,2025-07-21
+CUST-1018,Mahnoor Ahmad,Haripur,Retail,Referral,2025-07-31
+CUST-1019,Rabia Ali,Bannu,Retail,Organic,2025-08-01
+CUST-1020,Ayesha Yousaf,Mardan,Retail,Social,2025-08-10
+CUST-1021,Ali Raza,Mardan,Retail,Social,2025-08-02
+CUST-1022,Ayesha Shah,Mardan,Retail,Paid Search,2025-08-25
+CUST-1023,Zainab Farooq,Peshawar,Retail,Referral,2025-08-13
+CUST-1024,Usman Khan,Kohat,Retail,Paid Search,2025-07-23
+CUST-1025,Bilal Aziz,Peshawar,Retail,Paid Search,2025-07-31
+CUST-1026,Noor Ali,Kohat,Retail,Paid Search,2025-08-04
+CUST-1027,Zainab Khan,Mardan,Retail,Organic,2025-08-08
+CUST-1028,Sana Aziz,Peshawar,Retail,Organic,2025-07-25
+CUST-1029,Adnan Nazir,Swat,Retail,Referral,2025-08-24
+CUST-1030,Waqas Aslam,Bannu,Retail,Organic,2025-07-22
+CUST-1031,Ali Aziz,Bannu,Retail,Paid Search,2025-07-20
+CUST-1032,Shazia Raza,Abbottabad,Retail,Referral,2025-07-27
+CUST-1033,Iqra Iqbal,Haripur,Retail,Social,2025-07-30
+CUST-1034,Ali Raza,Kohat,Retail,Referral,2025-08-27
+CUST-1035,Usman Raza,Swat,Retail,Social,2025-08-11
+CUST-1036,Mahnoor Farooq,Kohat,Retail,Organic,2025-07-17
+CUST-1037,Iqra Rehman,Peshawar,Retail,Promo Campaign,2025-08-17
+CUST-1038,Adnan Raza,Bannu,Retail,Paid Search,2025-07-23
+CUST-1039,Rabia Nazir,Peshawar,Retail,Paid Search,2025-08-28
+CUST-1040,Shazia Farooq,Mardan,Retail,Paid Search,2025-07-30
+CUST-1041,Iqra Aslam,Mardan,Retail,Social,2025-07-25
+CUST-1042,Waqas Aziz,Dera Ismail Khan,Retail,Referral,2025-07-27
+CUST-1043,Imran Yousaf,Mardan,Retail,Organic,2025-07-27
+CUST-1044,Maryam Ali,Dera Ismail Khan,Retail,Social,2025-08-14
+CUST-1045,Zainab Ahmad,Haripur,Retail,Referral,2025-08-28
+CUST-1046,Tariq Shah,Bannu,Retail,Paid Search,2025-08-01
+CUST-1047,Hassan Hussain,Swat,Retail,Organic,2025-08-08
+CUST-1048,Hira Aslam,Haripur,Retail,Promo Campaign,2025-08-07
+CUST-1049,Khalid Nazir,Kohat,Retail,Referral,2025-08-12
+CUST-1050,Noor Yousaf,Haripur,Retail,Paid Search,2025-07-28
+CUST-1051,Shazia Shah,Abbottabad,Retail,Organic,2025-08-18
+CUST-1052,Usman Khan,Peshawar,Retail,Referral,2025-07-25
+CUST-1053,Adnan Khan,Peshawar,Retail,Social,2025-08-05
+CUST-1054,Usman Rehman,Dera Ismail Khan,Retail,Social,2025-08-08
+CUST-1055,Iqra Aslam,Abbottabad,Retail,Promo Campaign,2025-08-03
+CUST-1056,Shazia Malik,Swat,Retail,Promo Campaign,2025-07-26
+CUST-1057,Fatima Ali,Swat,Retail,Paid Search,2025-08-01
+CUST-1058,Shazia Nazir,Kohat,Retail,Organic,2025-08-07
+CUST-1059,Shahid Ahmad,Mardan,Retail,Promo Campaign,2025-07-22
+CUST-1060,Saima Khan,Haripur,Retail,Paid Search,2025-08-06
+CUST-1061,Zainab Malik,Mardan,Retail,Paid Search,2025-08-20
+CUST-1062,Khalid Shah,Mardan,Retail,Organic,2025-08-17
+CUST-1063,Bilal Nazir,Haripur,Retail,Social,2025-08-26
+CUST-1064,Zainab Raza,Kohat,Retail,Paid Search,2025-08-06
+CUST-1065,Maryam Farooq,Bannu,Retail,Organic,2025-08-07
+CUST-1066,Shazia Malik,Bannu,Retail,Social,2025-08-24
+CUST-1067,Shazia Malik,Mardan,Retail,Organic,2025-07-31
+CUST-1068,Hira Rehman,Bannu,Retail,Promo Campaign,2025-08-05
+CUST-1069,Ahmed Ahmad,Swat,Retail,Social,2025-07-26
+CUST-1070,Hassan Nazir,Abbottabad,Retail,Organic,2025-08-24
+CUST-1071,Hassan Farooq,Abbottabad,Retail,Social,2025-08-18
+CUST-1072,Saima Shah,Abbottabad,Retail,Paid Search,2025-08-08
+CUST-1073,Tariq Iqbal,Swat,Retail,Paid Search,2025-08-08
+CUST-1074,Mahnoor Yousaf,Swat,Retail,Referral,2025-08-25
+CUST-1075,Rabia Aziz,Haripur,Retail,Organic,2025-07-21
+CUST-1076,Imran Farooq,Mardan,Retail,Promo Campaign,2025-08-08
+CUST-1077,Shazia Iqbal,Abbottabad,Retail,Social,2025-07-29
+CUST-1078,Ali Ahmad,Mardan,Retail,Paid Search,2025-08-09
+CUST-1079,Khalid Khan,Kohat,Retail,Paid Search,2025-08-22
+CUST-1080,Hamza Aslam,Swat,Retail,Paid Search,2025-08-06
+CUST-1081,Saima Malik,Dera Ismail Khan,Retail,Social,2025-07-21
+CUST-1082,Ayesha Aslam,Bannu,Retail,Paid Search,2025-08-01
+CUST-1083,Hassan Khan,Peshawar,Retail,Referral,2025-07-25
+CUST-1084,Adnan Aslam,Haripur,Retail,Promo Campaign,2025-08-10
+CUST-1085,Hamza Aziz,Mardan,Retail,Paid Search,2025-08-12
+CUST-1086,Noor Khan,Haripur,Retail,Social,2025-08-15
+CUST-1087,Shahid Aslam,Bannu,Retail,Organic,2025-08-24
+CUST-1088,Ali Ali,Dera Ismail Khan,Retail,Paid Search,2025-07-18
+CUST-1089,Ahmed Ahmad,Peshawar,Retail,Paid Search,2025-08-04
+CUST-1090,Rabia Shah,Kohat,Retail,Referral,2025-08-12
+CUST-1091,Adnan Aziz,Abbottabad,Retail,Paid Search,2025-08-10
+CUST-1092,Bilal Nazir,Dera Ismail Khan,Retail,Paid Search,2025-08-10
+CUST-1093,Khalid Ahmad,Dera Ismail Khan,Retail,Paid Search,2025-08-21
+CUST-1094,Ahmed Malik,Abbottabad,Retail,Organic,2025-08-08
+CUST-1095,Omar Nazir,Peshawar,Retail,Referral,2025-07-27
+CUST-1096,Maryam Shah,Haripur,Retail,Paid Search,2025-07-25
+CUST-1097,Shazia Nazir,Haripur,Retail,Social,2025-07-27
+CUST-1098,Zainab Nazir,Bannu,Retail,Referral,2025-08-28
+CUST-1099,Saima Aslam,Swat,Retail,Paid Search,2025-08-20
+CUST-1100,Hassan Nazir,Peshawar,Wholesale,Organic,2025-08-09
+CUST-1101,Mahnoor Khan,Abbottabad,Retail,Referral,2025-07-28
+CUST-1102,Omar Shah,Peshawar,Retail,Paid Search,2025-07-18
+CUST-1103,Iqra Iqbal,Bannu,Retail,Paid Search,2025-08-07
+CUST-1104,Ali Raza,Haripur,Retail,Promo Campaign,2025-07-24
+CUST-1105,Zainab Rehman,Swat,Retail,Referral,2025-07-17
+CUST-1106,Ayesha Farooq,Swat,Retail,Paid Search,2025-07-20
+CUST-1107,Maryam Malik,Kohat,Retail,Paid Search,2025-08-22
+CUST-1108,Adnan Ali,Mardan,Retail,Referral,2025-08-05
+CUST-1109,Rabia Malik,Mardan,Retail,Organic,2025-09-04
+CUST-1110,Omar Hussain,Mardan,Retail,Social,2025-08-28
+CUST-1111,Shahid Ahmad,Mardan,Retail,Referral,2025-09-08
+CUST-1112,Hassan Malik,Peshawar,Retail,Paid Search,2025-08-27
+CUST-1113,Sana Khan,Bannu,Wholesale,Paid Search,2025-09-04
+CUST-1114,Khalid Hussain,Bannu,Retail,Paid Search,2025-08-23
+CUST-1115,Ali Khan,Mardan,Retail,Referral,2025-09-23
+CUST-1116,Usman Farooq,Haripur,Retail,Paid Search,2025-08-29
+CUST-1117,Ahmed Farooq,Mardan,Retail,Paid Search,2025-09-20
+CUST-1118,Maryam Ahmad,Bannu,Retail,Paid Search,2025-09-09
+CUST-1119,Bilal Nazir,Haripur,Retail,Promo Campaign,2025-09-11
+CUST-1120,Tariq Nazir,Mardan,Retail,Social,2025-08-24
+CUST-1121,Waqas Raza,Abbottabad,Wholesale,Social,2025-09-03
+CUST-1122,Fatima Khan,Mardan,Retail,Organic,2025-08-24
+CUST-1123,Waqas Shah,Peshawar,Retail,Referral,2025-08-30
+CUST-1124,Fatima Khan,Peshawar,Retail,Social,2025-09-08
+CUST-1125,Maryam Yousaf,Dera Ismail Khan,Retail,Paid Search,2025-09-18
+CUST-1126,Adnan Khan,Bannu,Retail,Referral,2025-08-29
+CUST-1127,Rabia Khan,Kohat,Retail,Social,2025-09-28
+CUST-1128,Ahmed Aziz,Dera Ismail Khan,Retail,Referral,2025-09-23
+CUST-1129,Ayesha Khan,Dera Ismail Khan,Wholesale,Social,2025-08-26
+CUST-1130,Maryam Malik,Abbottabad,Retail,Paid Search,2025-09-14
+CUST-1131,Shazia Raza,Mardan,Retail,Organic,2025-09-26
+CUST-1132,Ayesha Farooq,Mardan,Retail,Paid Search,2025-08-31
+CUST-1133,Saima Rehman,Abbottabad,Retail,Referral,2025-09-16
+CUST-1134,Mahnoor Hussain,Swat,Retail,Social,2025-09-05
+CUST-1135,Adnan Khan,Kohat,Retail,Organic,2025-08-25
+CUST-1136,Rabia Hussain,Bannu,Retail,Organic,2025-08-31
+CUST-1137,Bilal Shah,Mardan,Retail,Paid Search,2025-09-11
+CUST-1138,Hamza Ali,Bannu,Retail,Organic,2025-08-20
+CUST-1139,Waqas Hussain,Dera Ismail Khan,Retail,Paid Search,2025-08-21
+CUST-1140,Adnan Shah,Bannu,Retail,Promo Campaign,2025-09-26
+CUST-1141,Zainab Ahmad,Dera Ismail Khan,Retail,Referral,2025-09-10
+CUST-1142,Ayesha Malik,Kohat,Retail,Promo Campaign,2025-09-01
+CUST-1143,Usman Iqbal,Mardan,Retail,Social,2025-09-18
+CUST-1144,Sana Rehman,Abbottabad,Retail,Paid Search,2025-08-22
+CUST-1145,Noor Malik,Swat,Wholesale,Organic,2025-09-09
+CUST-1146,Hassan Khan,Bannu,Retail,Social,2025-09-19
+CUST-1147,Bilal Hussain,Bannu,Retail,Organic,2025-08-16
+CUST-1148,Waqas Hussain,Peshawar,Retail,Paid Search,2025-09-09
+CUST-1149,Hassan Nazir,Bannu,Retail,Paid Search,2025-09-18
+CUST-1150,Zainab Ali,Haripur,Retail,Paid Search,2025-09-18
+CUST-1151,Tariq Yousaf,Dera Ismail Khan,Retail,Social,2025-08-21
+CUST-1152,Sana Nazir,Dera Ismail Khan,Retail,Paid Search,2025-09-11
+CUST-1153,Tariq Aslam,Dera Ismail Khan,Wholesale,Social,2025-08-17
+CUST-1154,Iqra Hussain,Mardan,Retail,Organic,2025-08-28
+CUST-1155,Shahid Ahmad,Bannu,Retail,Referral,2025-09-08
+CUST-1156,Adnan Nazir,Kohat,Retail,Paid Search,2025-08-30
+CUST-1157,Rabia Shah,Kohat,Retail,Referral,2025-09-15
+CUST-1158,Adnan Hussain,Bannu,Retail,Paid Search,2025-08-14
+CUST-1159,Hamza Rehman,Swat,Retail,Referral,2025-08-29
+CUST-1160,Tariq Ahmad,Swat,Retail,Referral,2025-08-20
+CUST-1161,Hamza Ahmad,Abbottabad,Retail,Paid Search,2025-08-20
+CUST-1162,Mahnoor Farooq,Dera Ismail Khan,Retail,Social,2025-08-25
+CUST-1163,Saima Hussain,Haripur,Retail,Referral,2025-09-16
+CUST-1164,Saima Yousaf,Bannu,Retail,Organic,2025-09-15
+CUST-1165,Imran Ali,Peshawar,Retail,Social,2025-09-19
+CUST-1166,Usman Ali,Kohat,Retail,Promo Campaign,2025-08-31
+CUST-1167,Adnan Shah,Abbottabad,Retail,Paid Search,2025-09-06
+CUST-1168,Ayesha Nazir,Peshawar,Retail,Organic,2025-09-20
+CUST-1169,Rabia Aziz,Bannu,Retail,Referral,2025-08-30
+CUST-1170,Bilal Farooq,Haripur,Wholesale,Social,2025-09-06
+CUST-1171,Iqra Malik,Abbottabad,Retail,Social,2025-09-27
+CUST-1172,Hassan Shah,Peshawar,Retail,Social,2025-08-13
+CUST-1173,Maryam Raza,Swat,Retail,Social,2025-09-03
+CUST-1174,Fatima Aziz,Abbottabad,Retail,Organic,2025-09-15
+CUST-1175,Ali Hussain,Dera Ismail Khan,Retail,Promo Campaign,2025-09-18
+CUST-1176,Ali Hussain,Swat,Retail,Referral,2025-09-10
+CUST-1177,Hira Hussain,Mardan,Retail,Organic,2025-09-10
+CUST-1178,Usman Iqbal,Abbottabad,Retail,Promo Campaign,2025-09-10
+CUST-1179,Usman Aziz,Mardan,Retail,Organic,2025-09-13
+CUST-1180,Bilal Ahmad,Haripur,Retail,Organic,2025-09-03
+CUST-1181,Ayesha Yousaf,Bannu,Retail,Organic,2025-08-27
+CUST-1182,Sana Aslam,Swat,Retail,Referral,2025-08-27
+CUST-1183,Rabia Hussain,Mardan,Retail,Referral,2025-08-20
+CUST-1184,Waqas Iqbal,Kohat,Retail,Paid Search,2025-08-21
+CUST-1185,Usman Aziz,Abbottabad,Retail,Paid Search,2025-08-13
+CUST-1186,Khalid Ali,Bannu,Retail,Paid Search,2025-09-27
+CUST-1187,Saima Ali,Mardan,Retail,Paid Search,2025-09-06
+CUST-1188,Ayesha Yousaf,Swat,Retail,Paid Search,2025-09-10
+CUST-1189,Imran Ali,Swat,Retail,Paid Search,2025-08-24
+CUST-1190,Usman Shah,Haripur,Retail,Referral,2025-08-14
+CUST-1191,Ali Farooq,Kohat,Retail,Organic,2025-09-23
+CUST-1192,Fatima Malik,Swat,Retail,Organic,2025-09-16
+CUST-1193,Usman Iqbal,Dera Ismail Khan,Retail,Social,2025-09-07
+CUST-1194,Hira Raza,Abbottabad,Retail,Paid Search,2025-08-30
+CUST-1195,Zainab Rehman,Bannu,Retail,Paid Search,2025-09-26
+CUST-1196,Khalid Nazir,Kohat,Retail,Referral,2025-09-14
+CUST-1197,Sana Farooq,Swat,Retail,Organic,2025-09-05
+CUST-1198,Hassan Yousaf,Haripur,Retail,Social,2025-09-28
+CUST-1199,Shazia Hussain,Kohat,Retail,Social,2025-09-24
+CUST-1200,Maryam Ahmad,Haripur,Retail,Referral,2025-09-06
+CUST-1201,Bilal Aslam,Abbottabad,Retail,Social,2025-09-06
+CUST-1202,Rabia Aslam,Mardan,Retail,Paid Search,2025-09-11
+CUST-1203,Iqra Nazir,Haripur,Retail,Paid Search,2025-08-28
+CUST-1204,Omar Farooq,Swat,Retail,Referral,2025-09-14
+CUST-1205,Adnan Iqbal,Peshawar,Retail,Social,2025-08-25
+CUST-1206,Ayesha Nazir,Swat,Retail,Paid Search,2025-09-04
+CUST-1207,Noor Nazir,Kohat,Wholesale,Social,2025-09-18
+CUST-1208,Hassan Iqbal,Swat,Retail,Social,2025-09-25
+CUST-1209,Imran Khan,Dera Ismail Khan,Retail,Social,2025-10-18
+CUST-1210,Rabia Ali,Dera Ismail Khan,Retail,Social,2025-09-29
+CUST-1211,Sana Nazir,Swat,Retail,Promo Campaign,2025-10-13
+CUST-1212,Maryam Farooq,Abbottabad,Retail,Organic,2025-10-11
+CUST-1213,Fatima Ali,Dera Ismail Khan,Retail,Social,2025-09-16
+CUST-1214,Rabia Ahmad,Mardan,Retail,Social,2025-09-20
+CUST-1215,Iqra Ahmad,Peshawar,Retail,Organic,2025-10-15
+CUST-1216,Iqra Malik,Kohat,Retail,Organic,2025-09-26
+CUST-1217,Khalid Raza,Kohat,Retail,Paid Search,2025-10-11
+CUST-1218,Imran Ahmad,Abbottabad,Retail,Promo Campaign,2025-10-05
+CUST-1219,Iqra Khan,Abbottabad,Retail,Referral,2025-10-07
+CUST-1220,Fatima Malik,Dera Ismail Khan,Retail,Social,2025-10-06
+CUST-1221,Imran Yousaf,Swat,Retail,Paid Search,2025-09-10
+CUST-1222,Usman Raza,Mardan,Retail,Social,2025-09-26
+CUST-1223,Ayesha Nazir,Mardan,Retail,Referral,2025-10-07
+CUST-1224,Noor Raza,Mardan,Retail,Organic,2025-10-25
+CUST-1225,Zainab Iqbal,Bannu,Retail,Organic,2025-10-12
+CUST-1226,Shazia Shah,Swat,Retail,Social,2025-10-27
+CUST-1227,Mahnoor Shah,Abbottabad,Retail,Social,2025-09-30
+CUST-1228,Hira Hussain,Bannu,Retail,Referral,2025-10-05
+CUST-1229,Waqas Iqbal,Kohat,Retail,Social,2025-10-14
+CUST-1230,Noor Nazir,Haripur,Retail,Promo Campaign,2025-10-11
+CUST-1231,Khalid Aslam,Mardan,Retail,Organic,2025-10-18
+CUST-1232,Shahid Malik,Mardan,Retail,Organic,2025-10-15
+CUST-1233,Shazia Ali,Swat,Retail,Social,2025-09-22
+CUST-1234,Maryam Hussain,Kohat,Retail,Social,2025-10-05
+CUST-1235,Omar Farooq,Peshawar,Retail,Social,2025-09-13
+CUST-1236,Hamza Khan,Haripur,Retail,Referral,2025-09-30
+CUST-1237,Khalid Rehman,Kohat,Retail,Promo Campaign,2025-10-10
+CUST-1238,Ayesha Iqbal,Peshawar,Retail,Paid Search,2025-09-26
+CUST-1239,Usman Yousaf,Mardan,Retail,Social,2025-10-06
+CUST-1240,Sana Khan,Swat,Retail,Promo Campaign,2025-10-19
+CUST-1241,Mahnoor Khan,Abbottabad,Retail,Social,2025-10-09
+CUST-1242,Zainab Nazir,Dera Ismail Khan,Retail,Social,2025-10-01
+CUST-1243,Ayesha Malik,Peshawar,Retail,Social,2025-09-25
+CUST-1244,Mahnoor Nazir,Swat,Retail,Social,2025-09-25
+CUST-1245,Rabia Ali,Swat,Retail,Paid Search,2025-10-20
+CUST-1246,Khalid Farooq,Kohat,Retail,Referral,2025-10-20
+CUST-1247,Zainab Aslam,Abbottabad,Retail,Paid Search,2025-10-06
+CUST-1248,Hassan Malik,Bannu,Retail,Referral,2025-10-08
+CUST-1249,Waqas Aslam,Kohat,Retail,Paid Search,2025-10-04
+CUST-1250,Noor Aziz,Swat,Retail,Organic,2025-09-28
+CUST-1251,Waqas Ahmad,Bannu,Retail,Social,2025-10-02
+CUST-1252,Hira Iqbal,Kohat,Retail,Referral,2025-09-27
+CUST-1253,Noor Aziz,Peshawar,Retail,Social,2025-10-13
+CUST-1254,Ayesha Rehman,Dera Ismail Khan,Retail,Organic,2025-09-18
+CUST-1255,Ahmed Farooq,Peshawar,Wholesale,Promo Campaign,2025-09-20
+CUST-1256,Usman Raza,Swat,Retail,Referral,2025-10-19
+CUST-1257,Sana Nazir,Bannu,Retail,Organic,2025-10-11
+CUST-1258,Saima Malik,Swat,Retail,Paid Search,2025-10-02
+CUST-1259,Ali Shah,Bannu,Retail,Social,2025-10-01
+CUST-1260,Sana Ali,Peshawar,Retail,Social,2025-10-22
+CUST-1261,Sana Farooq,Bannu,Retail,Organic,2025-10-03
+CUST-1262,Omar Farooq,Bannu,Retail,Paid Search,2025-10-15
+CUST-1263,Iqra Hussain,Abbottabad,Retail,Social,2025-09-29
+CUST-1264,Hamza Aslam,Swat,Retail,Paid Search,2025-09-28
+CUST-1265,Rabia Yousaf,Bannu,Retail,Referral,2025-10-09
+CUST-1266,Ahmed Hussain,Haripur,Retail,Organic,2025-10-14
+CUST-1267,Fatima Nazir,Bannu,Retail,Organic,2025-10-05
+CUST-1268,Omar Aslam,Mardan,Retail,Paid Search,2025-10-14
+CUST-1269,Tariq Malik,Peshawar,Retail,Promo Campaign,2025-10-01
+CUST-1270,Zainab Khan,Peshawar,Retail,Promo Campaign,2025-09-24
+CUST-1271,Ahmed Shah,Bannu,Retail,Referral,2025-10-08
+CUST-1272,Sana Ahmad,Peshawar,Retail,Social,2025-10-14
+CUST-1273,Hassan Iqbal,Swat,Retail,Referral,2025-10-19
+CUST-1274,Zainab Khan,Dera Ismail Khan,Retail,Social,2025-09-23
+CUST-1275,Khalid Hussain,Kohat,Retail,Referral,2025-09-17
+CUST-1276,Usman Shah,Swat,Retail,Referral,2025-10-02
+CUST-1277,Zainab Aziz,Mardan,Retail,Promo Campaign,2025-09-15
+CUST-1278,Hassan Malik,Haripur,Retail,Referral,2025-10-18
+CUST-1279,Tariq Iqbal,Abbottabad,Retail,Paid Search,2025-10-18
+CUST-1280,Ali Ali,Kohat,Retail,Paid Search,2025-10-04
+CUST-1281,Ayesha Hussain,Kohat,Retail,Social,2025-09-24
+CUST-1282,Hamza Khan,Haripur,Retail,Social,2025-10-13
+CUST-1283,Adnan Iqbal,Bannu,Retail,Referral,2025-09-22
+CUST-1284,Iqra Khan,Swat,Retail,Social,2025-10-16
+CUST-1285,Mahnoor Hussain,Peshawar,Retail,Paid Search,2025-09-28
+CUST-1286,Adnan Malik,Abbottabad,Retail,Promo Campaign,2025-10-23
+CUST-1287,Zainab Hussain,Peshawar,Retail,Paid Search,2025-10-15
+CUST-1288,Waqas Aziz,Bannu,Retail,Social,2025-10-01
+CUST-1289,Mahnoor Iqbal,Abbottabad,Retail,Paid Search,2025-09-24
+CUST-1290,Mahnoor Ali,Dera Ismail Khan,Retail,Paid Search,2025-10-19
+CUST-1291,Waqas Ali,Kohat,Retail,Referral,2025-10-06
+CUST-1292,Shazia Yousaf,Swat,Retail,Paid Search,2025-09-26
+CUST-1293,Hassan Ali,Haripur,Retail,Social,2025-10-05
+CUST-1294,Ahmed Iqbal,Peshawar,Retail,Organic,2025-10-21
+CUST-1295,Bilal Nazir,Mardan,Retail,Promo Campaign,2025-10-03
+CUST-1296,Omar Ahmad,Haripur,Retail,Social,2025-10-04
+CUST-1297,Zainab Ali,Dera Ismail Khan,Retail,Organic,2025-09-28
+CUST-1298,Ahmed Nazir,Peshawar,Retail,Paid Search,2025-09-16
+CUST-1299,Zainab Ali,Mardan,Retail,Organic,2025-09-30
+CUST-1300,Omar Hussain,Mardan,Retail,Promo Campaign,2025-10-30
+CUST-1301,Iqra Nazir,Swat,Retail,Social,2025-11-10
+CUST-1302,Maryam Nazir,Peshawar,Retail,Referral,2025-10-29
+CUST-1303,Adnan Hussain,Dera Ismail Khan,Retail,Social,2025-10-25
+CUST-1304,Ali Rehman,Mardan,Retail,Referral,2025-10-27
+CUST-1305,Fatima Rehman,Peshawar,Retail,Paid Search,2025-10-28
+CUST-1306,Shazia Raza,Abbottabad,Retail,Promo Campaign,2025-11-12
+CUST-1307,Tariq Ali,Haripur,Retail,Social,2025-11-07
+CUST-1308,Hira Farooq,Haripur,Retail,Referral,2025-11-07
+CUST-1309,Hamza Aslam,Mardan,Retail,Social,2025-11-03
+CUST-1310,Omar Shah,Haripur,Retail,Paid Search,2025-10-26
+CUST-1311,Hira Yousaf,Haripur,Retail,Paid Search,2025-11-07
+CUST-1312,Tariq Aslam,Bannu,Retail,Paid Search,2025-11-17
+CUST-1313,Bilal Malik,Abbottabad,Retail,Referral,2025-11-22
+CUST-1314,Maryam Iqbal,Haripur,Retail,Social,2025-11-09
+CUST-1315,Hamza Raza,Abbottabad,Retail,Paid Search,2025-11-11
+CUST-1316,Bilal Raza,Haripur,Retail,Referral,2025-10-29
+CUST-1317,Saima Rehman,Swat,Retail,Paid Search,2025-11-30
+CUST-1318,Omar Nazir,Kohat,Retail,Paid Search,2025-11-14
+CUST-1319,Imran Khan,Mardan,Retail,Social,2025-11-10
+CUST-1320,Maryam Iqbal,Kohat,Retail,Referral,2025-11-15
+CUST-1321,Tariq Farooq,Dera Ismail Khan,Retail,Social,2025-11-14
+CUST-1322,Sana Farooq,Peshawar,Retail,Paid Search,2025-11-17
+CUST-1323,Ali Raza,Kohat,Retail,Paid Search,2025-11-03
+CUST-1324,Shazia Ali,Kohat,Retail,Social,2025-11-09
+CUST-1325,Maryam Shah,Kohat,Retail,Social,2025-11-11
+CUST-1326,Hassan Yousaf,Swat,Retail,Promo Campaign,2025-10-20
+CUST-1327,Ali Shah,Abbottabad,Retail,Organic,2025-11-07
+CUST-1328,Hassan Yousaf,Kohat,Retail,Referral,2025-11-05
+CUST-1329,Hamza Khan,Abbottabad,Retail,Social,2025-10-22
+CUST-1330,Iqra Nazir,Peshawar,Retail,Social,2025-11-27
+CUST-1331,Fatima Malik,Bannu,Retail,Social,2025-10-30
+CUST-1332,Shahid Hussain,Dera Ismail Khan,Retail,Promo Campaign,2025-11-08
+CUST-1333,Bilal Nazir,Kohat,Retail,Paid Search,2025-11-18
+CUST-1334,Imran Hussain,Haripur,Retail,Social,2025-10-24
+CUST-1335,Ahmed Nazir,Mardan,Retail,Referral,2025-11-17
+CUST-1336,Omar Aslam,Peshawar,Retail,Paid Search,2025-11-15
+CUST-1337,Imran Malik,Mardan,Retail,Paid Search,2025-11-08
+CUST-1338,Omar Ahmad,Haripur,Retail,Paid Search,2025-10-30
+CUST-1339,Waqas Aslam,Kohat,Retail,Referral,2025-10-31
+CUST-1340,Khalid Malik,Bannu,Retail,Social,2025-11-16
+CUST-1341,Ahmed Rehman,Haripur,Retail,Paid Search,2025-11-12
+CUST-1342,Tariq Yousaf,Peshawar,Retail,Organic,2025-11-07
+CUST-1343,Fatima Khan,Swat,Retail,Paid Search,2025-11-08
+CUST-1344,Iqra Yousaf,Haripur,Retail,Paid Search,2025-10-26
+CUST-1345,Bilal Iqbal,Bannu,Retail,Social,2025-11-12
+CUST-1346,Imran Iqbal,Abbottabad,Retail,Social,2025-11-24
+CUST-1347,Bilal Aziz,Peshawar,Retail,Referral,2025-10-27
+CUST-1348,Shazia Yousaf,Mardan,Retail,Paid Search,2025-10-21
+CUST-1349,Shazia Malik,Kohat,Retail,Referral,2025-11-14
+CUST-1350,Maryam Aslam,Dera Ismail Khan,Retail,Paid Search,2025-10-26
+CUST-1351,Zainab Ahmad,Haripur,Retail,Organic,2025-11-14
+CUST-1352,Sana Ali,Abbottabad,Retail,Paid Search,2025-11-16
+CUST-1353,Saima Aslam,Kohat,Retail,Referral,2025-11-15
+CUST-1354,Shazia Iqbal,Haripur,Retail,Social,2025-10-31
+CUST-1355,Fatima Aslam,Mardan,Retail,Social,2025-11-12
+CUST-1356,Imran Shah,Kohat,Retail,Organic,2025-10-29
+CUST-1357,Shazia Raza,Bannu,Retail,Referral,2025-11-09
+CUST-1358,Waqas Farooq,Bannu,Retail,Paid Search,2025-10-26
+CUST-1359,Waqas Nazir,Swat,Retail,Organic,2025-11-07
+CUST-1360,Ali Malik,Kohat,Retail,Promo Campaign,2025-10-30
+CUST-1361,Zainab Hussain,Abbottabad,Retail,Social,2025-10-25
+CUST-1362,Hassan Aslam,Mardan,Retail,Social,2025-10-30
+CUST-1363,Rabia Farooq,Swat,Retail,Social,2025-10-28
+CUST-1364,Bilal Raza,Dera Ismail Khan,Retail,Social,2025-10-19
+CUST-1365,Maryam Raza,Bannu,Retail,Organic,2025-11-22
+CUST-1366,Imran Iqbal,Bannu,Retail,Referral,2025-10-26
+CUST-1367,Zainab Ali,Peshawar,Retail,Social,2025-11-06
+CUST-1368,Imran Raza,Bannu,Retail,Organic,2025-11-24
+CUST-1369,Hassan Iqbal,Abbottabad,Retail,Organic,2025-10-19
+CUST-1370,Waqas Shah,Kohat,Retail,Promo Campaign,2025-10-31
+CUST-1371,Hamza Yousaf,Peshawar,Retail,Organic,2025-11-03
+CUST-1372,Ahmed Farooq,Kohat,Retail,Organic,2025-11-26
+CUST-1373,Waqas Khan,Peshawar,Retail,Organic,2025-11-02
+CUST-1374,Omar Ahmad,Bannu,Retail,Referral,2025-11-08
+CUST-1375,Iqra Aslam,Bannu,Retail,Organic,2025-11-04
+CUST-1376,Hamza Iqbal,Swat,Retail,Referral,2025-11-02
+CUST-1377,Maryam Ahmad,Peshawar,Retail,Paid Search,2025-11-05
+CUST-1378,Khalid Ahmad,Dera Ismail Khan,Retail,Paid Search,2025-11-08
+CUST-1379,Adnan Khan,Haripur,Retail,Organic,2025-10-24
+CUST-1380,Adnan Aslam,Peshawar,Retail,Organic,2025-10-26
+CUST-1381,Omar Raza,Mardan,Retail,Social,2025-11-11
+CUST-1382,Iqra Iqbal,Kohat,Retail,Paid Search,2025-11-16
+CUST-1383,Adnan Yousaf,Dera Ismail Khan,Retail,Paid Search,2025-11-01
+CUST-1384,Zainab Aslam,Peshawar,Retail,Referral,2025-11-01
+CUST-1385,Waqas Ali,Bannu,Retail,Paid Search,2025-10-31
+CUST-1386,Waqas Raza,Dera Ismail Khan,Retail,Referral,2025-11-05
+CUST-1387,Imran Nazir,Swat,Retail,Organic,2025-11-08
+CUST-1388,Shahid Ali,Mardan,Retail,Social,2025-11-14
+CUST-1389,Maryam Aziz,Abbottabad,Retail,Paid Search,2025-11-16
+CUST-1390,Bilal Aslam,Abbottabad,Retail,Social,2025-10-27
+CUST-1391,Usman Iqbal,Kohat,Retail,Referral,2025-10-23
+CUST-1392,Omar Nazir,Abbottabad,Retail,Social,2025-11-24
+CUST-1393,Hassan Raza,Kohat,Retail,Paid Search,2025-11-16
+CUST-1394,Ayesha Khan,Haripur,Retail,Paid Search,2025-10-18
+CUST-1395,Bilal Shah,Bannu,Retail,Paid Search,2025-10-24
+CUST-1396,Saima Rehman,Peshawar,Retail,Promo Campaign,2025-12-18
+CUST-1397,Sana Khan,Peshawar,Retail,Promo Campaign,2025-12-07
+CUST-1398,Ali Raza,Mardan,Retail,Social,2025-11-25
+CUST-1399,Sana Nazir,Haripur,Retail,Paid Search,2025-11-22
+CUST-1400,Hassan Iqbal,Haripur,Retail,Paid Search,2025-12-14
+CUST-1401,Saima Khan,Dera Ismail Khan,Retail,Referral,2025-12-09
+CUST-1402,Tariq Aslam,Bannu,Retail,Referral,2025-12-13
+CUST-1403,Adnan Iqbal,Mardan,Retail,Paid Search,2025-11-28
+CUST-1404,Mahnoor Ahmad,Bannu,Retail,Organic,2025-11-26
+CUST-1405,Saima Nazir,Kohat,Retail,Social,2025-12-01
+CUST-1406,Zainab Aziz,Haripur,Retail,Referral,2025-12-17
+CUST-1407,Hamza Khan,Abbottabad,Retail,Social,2025-12-11
+CUST-1408,Ali Shah,Dera Ismail Khan,Retail,Organic,2025-11-29
+CUST-1409,Maryam Ahmad,Mardan,Retail,Social,2025-12-06
+CUST-1410,Sana Khan,Kohat,Retail,Organic,2025-11-15
+CUST-1411,Ahmed Shah,Peshawar,Retail,Social,2025-12-10
+CUST-1412,Ali Shah,Bannu,Retail,Referral,2025-12-08
+CUST-1413,Khalid Nazir,Kohat,Retail,Paid Search,2025-12-09
+CUST-1414,Khalid Farooq,Haripur,Retail,Social,2025-12-08
+CUST-1415,Shahid Khan,Abbottabad,Retail,Social,2025-12-15
+CUST-1416,Shazia Aslam,Bannu,Retail,Paid Search,2025-12-12
+CUST-1417,Iqra Farooq,Swat,Retail,Referral,2025-12-06
+CUST-1418,Tariq Rehman,Haripur,Retail,Social,2025-12-11
+CUST-1419,Imran Rehman,Abbottabad,Retail,Organic,2025-12-03
+CUST-1420,Waqas Nazir,Haripur,Retail,Paid Search,2025-11-20
+CUST-1421,Imran Rehman,Dera Ismail Khan,Retail,Paid Search,2025-11-11
+CUST-1422,Ali Ahmad,Mardan,Retail,Referral,2025-12-03
+CUST-1423,Saima Rehman,Bannu,Retail,Paid Search,2025-12-07
+CUST-1424,Shahid Raza,Abbottabad,Retail,Social,2025-12-19
+CUST-1425,Hassan Aziz,Swat,Retail,Paid Search,2025-12-05
+CUST-1426,Sana Aziz,Mardan,Retail,Paid Search,2025-12-06
+CUST-1427,Tariq Iqbal,Swat,Retail,Paid Search,2025-12-12
+CUST-1428,Ayesha Iqbal,Peshawar,Retail,Paid Search,2025-12-10
+CUST-1429,Omar Aslam,Mardan,Retail,Paid Search,2025-12-18
+CUST-1430,Fatima Rehman,Abbottabad,Retail,Social,2025-12-04
+CUST-1431,Noor Farooq,Dera Ismail Khan,Retail,Social,2025-11-26
+CUST-1432,Ayesha Nazir,Bannu,Retail,Organic,2025-11-22
+CUST-1433,Maryam Ali,Swat,Retail,Paid Search,2025-11-29
+CUST-1434,Saima Shah,Kohat,Retail,Referral,2025-12-21
+CUST-1435,Ayesha Rehman,Bannu,Retail,Promo Campaign,2025-11-30
+CUST-1436,Saima Ali,Dera Ismail Khan,Retail,Promo Campaign,2025-12-07
+CUST-1437,Saima Malik,Swat,Retail,Organic,2025-12-02
+CUST-1438,Shazia Iqbal,Bannu,Retail,Paid Search,2025-12-18
+CUST-1439,Maryam Rehman,Abbottabad,Retail,Referral,2025-12-05
+CUST-1440,Imran Hussain,Haripur,Retail,Promo Campaign,2025-12-16
+CUST-1441,Waqas Farooq,Bannu,Retail,Promo Campaign,2025-12-04
+CUST-1442,Shahid Iqbal,Abbottabad,Retail,Referral,2025-11-25
+CUST-1443,Bilal Farooq,Bannu,Retail,Organic,2025-11-15
+CUST-1444,Hassan Raza,Haripur,Retail,Referral,2025-12-12
+CUST-1445,Zainab Aslam,Swat,Retail,Paid Search,2025-11-13
+CUST-1446,Adnan Aziz,Dera Ismail Khan,Retail,Paid Search,2025-12-16
+CUST-1447,Waqas Malik,Haripur,Retail,Paid Search,2025-12-28
+CUST-1448,Shahid Farooq,Mardan,Retail,Organic,2025-11-15
+CUST-1449,Ahmed Malik,Peshawar,Retail,Promo Campaign,2025-11-14
+CUST-1450,Hamza Khan,Kohat,Retail,Referral,2025-12-05
+CUST-1451,Rabia Farooq,Mardan,Retail,Paid Search,2025-12-05
+CUST-1452,Hamza Hussain,Mardan,Retail,Organic,2025-11-20
+CUST-1453,Zainab Ahmad,Mardan,Retail,Social,2025-12-12
+CUST-1454,Saima Raza,Swat,Retail,Referral,2025-12-10
+CUST-1455,Imran Malik,Swat,Retail,Paid Search,2025-12-03
+CUST-1456,Hira Nazir,Mardan,Retail,Paid Search,2025-11-25
+CUST-1457,Omar Farooq,Mardan,Retail,Organic,2025-11-29
+CUST-1458,Imran Ahmad,Bannu,Retail,Social,2025-11-29
+CUST-1459,Sana Ali,Swat,Retail,Social,2025-12-16
+CUST-1460,Sana Raza,Bannu,Retail,Paid Search,2025-12-02
+CUST-1461,Fatima Khan,Haripur,Retail,Paid Search,2025-12-21
+CUST-1462,Shazia Hussain,Abbottabad,Retail,Paid Search,2025-12-03
+CUST-1463,Saima Farooq,Bannu,Retail,Organic,2025-12-01
+CUST-1464,Ayesha Hussain,Haripur,Retail,Paid Search,2025-11-29
+CUST-1465,Omar Aziz,Bannu,Retail,Social,2025-12-19
+CUST-1466,Imran Rehman,Abbottabad,Retail,Social,2025-11-20
+CUST-1467,Hira Raza,Mardan,Retail,Social,2025-12-03
+CUST-1468,Hamza Iqbal,Bannu,Retail,Referral,2025-12-13
+CUST-1469,Khalid Shah,Swat,Retail,Paid Search,2025-12-20
+CUST-1470,Imran Yousaf,Kohat,Retail,Paid Search,2025-12-22
+CUST-1471,Ali Malik,Kohat,Retail,Organic,2025-12-11
+CUST-1472,Omar Ali,Bannu,Retail,Organic,2025-12-07
+CUST-1473,Shazia Shah,Kohat,Retail,Social,2025-11-25
+CUST-1474,Rabia Malik,Mardan,Retail,Organic,2025-12-05
+CUST-1475,Hira Shah,Swat,Retail,Referral,2025-12-06
+CUST-1476,Fatima Iqbal,Mardan,Retail,Organic,2025-11-18
+CUST-1477,Bilal Shah,Dera Ismail Khan,Retail,Social,2025-12-12
+CUST-1478,Imran Hussain,Kohat,Retail,Paid Search,2025-12-01
+CUST-1479,Tariq Ali,Mardan,Retail,Organic,2025-11-15
+CUST-1480,Waqas Khan,Swat,Wholesale,Social,2025-12-06
+CUST-1481,Saima Nazir,Dera Ismail Khan,Retail,Organic,2025-11-30
+CUST-1482,Waqas Rehman,Haripur,Retail,Social,2025-11-24
+CUST-1483,Mahnoor Nazir,Peshawar,Retail,Paid Search,2025-11-14
+CUST-1484,Hira Hussain,Swat,Retail,Social,2025-12-12
+CUST-1485,Shazia Aziz,Dera Ismail Khan,Retail,Organic,2025-11-24
+CUST-1486,Mahnoor Ali,Peshawar,Retail,Organic,2025-11-22
+CUST-1487,Saima Khan,Dera Ismail Khan,Retail,Organic,2025-11-12
+CUST-1488,Shazia Aziz,Swat,Retail,Paid Search,2025-12-14
+CUST-1489,Usman Farooq,Bannu,Retail,Organic,2025-12-07
+CUST-1490,Hamza Hussain,Peshawar,Retail,Paid Search,2025-12-06
+CUST-1491,Rabia Khan,Dera Ismail Khan,Retail,Paid Search,2025-12-08
+CUST-1492,Ayesha Aziz,Abbottabad,Retail,Paid Search,2025-11-17
+CUST-1493,Bilal Aslam,Bannu,Retail,Social,2025-11-21
+CUST-1494,Shahid Rehman,Abbottabad,Retail,Referral,2025-12-05
+CUST-1495,Shahid Nazir,Haripur,Retail,Referral,2025-12-06
+CUST-1496,Tariq Ahmad,Kohat,Retail,Promo Campaign,2025-12-19
+CUST-1497,Saima Ali,Mardan,Retail,Referral,2025-12-24
+CUST-1498,Tariq Rehman,Haripur,Retail,Promo Campaign,2025-12-15
+CUST-1499,Bilal Aslam,Bannu,Wholesale,Paid Search,2024-09-03
+CUST-1500,Noor Aslam,Mardan,Retail,Promo Campaign,2025-01-27
+CUST-1501,Noor Khan,Dera Ismail Khan,Retail,Paid Search,2025-06-17
+CUST-1502,Shazia Iqbal,Abbottabad,Retail,Referral,2025-10-11
+CUST-1503,Bilal Yousaf,Mardan,Retail,Social,2024-08-20
+CUST-1504,Omar Shah,Haripur,Retail,Organic,2024-10-09
+CUST-1505,Omar Raza,Bannu,Retail,Promo Campaign,2025-03-14
+CUST-1506,Iqra Aslam,Dera Ismail Khan,Retail,Social,2025-01-26
+CUST-1507,Ahmed Ali,Kohat,Retail,Organic,2025-11-26
+CUST-1508,Iqra Farooq,Haripur,Retail,Social,2024-12-28
+CUST-1509,Hira Aziz,Haripur,Retail,Organic,2025-07-15
+CUST-1510,Hassan Aziz,Peshawar,Retail,Referral,2024-07-13
+CUST-1511,Saima Nazir,Mardan,Retail,Referral,2024-10-09
+CUST-1512,Adnan Iqbal,Mardan,Retail,Organic,2025-09-26
+CUST-1513,Ahmed Farooq,Abbottabad,Retail,Social,2025-05-17
+CUST-1514,Usman Iqbal,Mardan,Retail,Organic,2025-05-15
+CUST-1515,Maryam Khan,Kohat,Retail,Organic,2025-05-06
+CUST-1516,Usman Shah,Kohat,Retail,Organic,2025-08-09
+CUST-1517,Shahid Raza,Abbottabad,Retail,Promo Campaign,2024-09-23
+CUST-1518,Mahnoor Yousaf,Peshawar,Retail,Referral,2025-02-21
+CUST-1519,Omar Khan,Peshawar,Retail,Organic,2024-12-18
+CUST-1520,Maryam Raza,Peshawar,Retail,Paid Search,2025-04-23
+CUST-1521,Mahnoor Shah,Abbottabad,Retail,Organic,2024-10-18
+CUST-1522,Fatima Rehman,Mardan,Retail,Social,2025-02-14
+CUST-1523,Fatima Malik,Dera Ismail Khan,Retail,Referral,2025-09-18
+CUST-1524,Ayesha Rehman,Haripur,Retail,Organic,2025-02-14
+CUST-1525,Zainab Rehman,Haripur,Retail,Paid Search,2025-12-07
+CUST-1526,Ayesha Hussain,Kohat,Retail,Organic,2024-12-25
+CUST-1527,Ahmed Hussain,Swat,Retail,Paid Search,2025-05-11
+CUST-1528,Ahmed Aslam,Dera Ismail Khan,Retail,Organic,2025-02-18
+CUST-1529,Rabia Farooq,Abbottabad,Retail,Paid Search,2025-01-31
+CUST-1530,Iqra Aslam,Mardan,Retail,Referral,2024-11-16
+CUST-1531,Shazia Nazir,Mardan,Retail,Social,2024-08-09
+CUST-1532,Tariq Iqbal,Bannu,Retail,Organic,2025-01-21
+CUST-1533,Rabia Nazir,Peshawar,Retail,Referral,2024-09-02
+CUST-1534,Sana Farooq,Haripur,Retail,Paid Search,2024-09-04
+CUST-1535,Waqas Rehman,Kohat,Retail,Organic,2025-10-29
+CUST-1536,Ali Aziz,Swat,Retail,Organic,2025-10-18
+CUST-1537,Imran Ali,Mardan,Retail,Organic,2025-06-30

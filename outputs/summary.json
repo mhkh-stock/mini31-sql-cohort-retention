@@ -1,0 +1,232 @@
+{
+  "pack": "Mini #31 \u2014 SQL Cohort Retention Pack",
+  "store_sample": "Bannu Bazaar Online (fictional, SAMPLE data only)",
+  "engine": "pure SQL on SQLite",
+  "window": {
+    "first_month": "2024-07",
+    "last_month": "2025-12",
+    "months": 18,
+    "as_of": "2025-12-31"
+  },
+  "definition": "active = Completed order only; cohort = month of first Completed order; Cancelled/Refunded excluded; unobservable triangle cells absent (right-censoring)",
+  "raw": {
+    "customers": 1537,
+    "orders": 4291,
+    "by_status": {
+      "Cancelled": {
+        "orders": 295,
+        "amount_pkr": 1660330
+      },
+      "Completed": {
+        "orders": 3883,
+        "amount_pkr": 26839280
+      },
+      "Refunded": {
+        "orders": 113,
+        "amount_pkr": 549610
+      }
+    }
+  },
+  "cohort_customers": 1499,
+  "never_completed_customers": 38,
+  "had_prior_cancelled_or_refunded_attempt": 120,
+  "cohort_sizes": {
+    "2024-07": 52,
+    "2024-08": 55,
+    "2024-09": 62,
+    "2024-10": 63,
+    "2024-11": 64,
+    "2024-12": 68,
+    "2025-01": 67,
+    "2025-02": 74,
+    "2025-03": 174,
+    "2025-04": 80,
+    "2025-05": 83,
+    "2025-06": 89,
+    "2025-07": 84,
+    "2025-08": 94,
+    "2025-09": 98,
+    "2025-10": 93,
+    "2025-11": 96,
+    "2025-12": 103
+  },
+  "completed_revenue_pkr": 26839280,
+  "pooled_retention": [
+    {
+      "offset": 1,
+      "active_customers": 319,
+      "observable_customers": 1396,
+      "retention_pct": 22.85
+    },
+    {
+      "offset": 2,
+      "active_customers": 288,
+      "observable_customers": 1300,
+      "retention_pct": 22.15
+    },
+    {
+      "offset": 3,
+      "active_customers": 233,
+      "observable_customers": 1207,
+      "retention_pct": 19.3
+    },
+    {
+      "offset": 6,
+      "active_customers": 136,
+      "observable_customers": 931,
+      "retention_pct": 14.61
+    },
+    {
+      "offset": 12,
+      "active_customers": 38,
+      "observable_customers": 364,
+      "retention_pct": 10.44
+    }
+  ],
+  "repeat_purchase": {
+    "all_cohorts_pct": 64.91,
+    "mature_cohorts_6m_plus_pct": 76.05,
+    "mature_customers": 931,
+    "median_days_to_second_order": 52,
+    "repeaters": 973
+  },
+  "promo_cohort_2025_03": {
+    "size": 174,
+    "promo_campaign_customers": 101,
+    "promo_share_pct": 58.0,
+    "retention_pct": {
+      "m1": 18.39,
+      "m3": 9.2,
+      "m6": 8.05
+    }
+  },
+  "bulk_buyer": {
+    "customer_id": "CUST-1499",
+    "cohort_month": "2024-09",
+    "largest_order_date": "2024-11-14",
+    "largest_order_pkr": 1850000,
+    "cohort_mean_ltv_pkr": 50715.97,
+    "cohort_mean_ltv_excl_bulk_pkr": 19645.74,
+    "cohort_median_ltv_pkr": 13630.0
+  },
+  "dormant_as_of_window_end": {
+    "dormant_90d": 774,
+    "dormant_180d": 448,
+    "dormant_180d_pct_of_cohort_customers": 29.89
+  },
+  "triangle": {
+    "observable_cells": 171,
+    "full_grid_cells": 324,
+    "censored_cells": 153
+  },
+  "quality_comparison": [
+    {
+      "dimension": "era",
+      "segment": "Early (Jul-Dec 2024)",
+      "customers": 364,
+      "observable_for_m1": 364,
+      "retention_m1_pct": 28.02,
+      "retention_m3_pct": 20.33,
+      "retention_m6_pct": 15.66,
+      "mean_ltv_to_date_pkr": 24684.04,
+      "median_ltv_to_date_pkr": 16145.0,
+      "mean_ltv_first_4_months_pkr": 15703.16
+    },
+    {
+      "dimension": "era",
+      "segment": "Middle (Jan-Jun 2025)",
+      "customers": 567,
+      "observable_for_m1": 567,
+      "retention_m1_pct": 19.05,
+      "retention_m3_pct": 16.4,
+      "retention_m6_pct": 13.93,
+      "mean_ltv_to_date_pkr": 19206.97,
+      "median_ltv_to_date_pkr": 10220.0,
+      "mean_ltv_first_4_months_pkr": 11796.88
+    },
+    {
+      "dimension": "era",
+      "segment": "Recent (Jul-Dec 2025)",
+      "customers": 568,
+      "observable_for_m1": 465,
+      "retention_m1_pct": 23.44,
+      "retention_m3_pct": 23.91,
+      "retention_m6_pct": null,
+      "mean_ltv_to_date_pkr": 12260.46,
+      "median_ltv_to_date_pkr": 6930.0,
+      "mean_ltv_first_4_months_pkr": 15595.07
+    },
+    {
+      "dimension": "channel",
+      "segment": "Referral",
+      "customers": 264,
+      "observable_for_m1": 247,
+      "retention_m1_pct": 33.6,
+      "retention_m3_pct": 27.83,
+      "retention_m6_pct": 26.62,
+      "mean_ltv_to_date_pkr": 25149.13,
+      "median_ltv_to_date_pkr": 15315.0,
+      "mean_ltv_first_4_months_pkr": 17811.32
+    },
+    {
+      "dimension": "channel",
+      "segment": "Organic",
+      "customers": 318,
+      "observable_for_m1": 297,
+      "retention_m1_pct": 29.63,
+      "retention_m3_pct": 23.31,
+      "retention_m6_pct": 20.09,
+      "mean_ltv_to_date_pkr": 19274.03,
+      "median_ltv_to_date_pkr": 13015.0,
+      "mean_ltv_first_4_months_pkr": 13802.93
+    },
+    {
+      "dimension": "channel",
+      "segment": "Paid Search",
+      "customers": 376,
+      "observable_for_m1": 343,
+      "retention_m1_pct": 21.28,
+      "retention_m3_pct": 21.28,
+      "retention_m6_pct": 12.32,
+      "mean_ltv_to_date_pkr": 20730.03,
+      "median_ltv_to_date_pkr": 9340.0,
+      "mean_ltv_first_4_months_pkr": 19221.39
+    },
+    {
+      "dimension": "channel",
+      "segment": "Social",
+      "customers": 327,
+      "observable_for_m1": 304,
+      "retention_m1_pct": 15.79,
+      "retention_m3_pct": 13.47,
+      "retention_m6_pct": 9.09,
+      "mean_ltv_to_date_pkr": 12334.4,
+      "median_ltv_to_date_pkr": 8220.0,
+      "mean_ltv_first_4_months_pkr": 9417.35
+    },
+    {
+      "dimension": "channel",
+      "segment": "Promo Campaign",
+      "customers": 214,
+      "observable_for_m1": 205,
+      "retention_m1_pct": 13.17,
+      "retention_m3_pct": 8.51,
+      "retention_m6_pct": 5.45,
+      "mean_ltv_to_date_pkr": 10480.98,
+      "median_ltv_to_date_pkr": 5735.0,
+      "mean_ltv_first_4_months_pkr": 6726.91
+    }
+  ],
+  "lesson_rows": {
+    "01_cohort_assignment": 19,
+    "02_cohort_size": 18,
+    "03_retention_triangle_counts": 171,
+    "04_retention_triangle_pct": 171,
+    "05_revenue_per_cohort_month": 171,
+    "06_cumulative_ltv_per_customer": 171,
+    "07_repeat_purchase_rate": 20,
+    "08_time_to_second_order": 8,
+    "09_cohort_quality_comparison": 8,
+    "10_churn_risk_dormant": 18
+  }
+}
