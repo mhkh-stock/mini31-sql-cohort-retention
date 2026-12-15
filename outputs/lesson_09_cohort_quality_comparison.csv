@@ -1,9 +1,9 @@
-dimension,segment,customers,observable_for_m1,retention_m1_pct,retention_m3_pct,retention_m6_pct,mean_ltv_to_date_pkr,median_ltv_to_date_pkr,mean_ltv_first_4_months_pkr
-era,Early (Jul-Dec 2024),364,364,28.02,20.33,15.66,24684.04,16145.0,15703.16
-era,Middle (Jan-Jun 2025),567,567,19.05,16.4,13.93,19206.97,10220.0,11796.88
-era,Recent (Jul-Dec 2025),568,465,23.44,23.91,,12260.46,6930.0,15595.07
-channel,Referral,264,247,33.6,27.83,26.62,25149.13,15315.0,17811.32
-channel,Organic,318,297,29.63,23.31,20.09,19274.03,13015.0,13802.93
-channel,Paid Search,376,343,21.28,21.28,12.32,20730.03,9340.0,19221.39
-channel,Social,327,304,15.79,13.47,9.09,12334.4,8220.0,9417.35
-channel,Promo Campaign,214,205,13.17,8.51,5.45,10480.98,5735.0,6726.91
+dimension,segment,customers,observable_for_m1,retention_m1_pct,observable_for_m3,retention_m3_pct,observable_for_m6,retention_m6_pct,mean_ltv_to_date_pkr,median_ltv_to_date_pkr,mean_ltv_first_4_months_pkr
+era,Early (Jul-Dec 2024),364,364,28.02,364,20.33,364,15.66,24684.04,16145.0,15703.16
+era,Middle (Jan-Jun 2025),567,567,19.05,567,16.4,567,13.93,19206.97,10220.0,11796.88
+era,Recent (Jul-Dec 2025),568,465,23.44,276,23.91,0,,12260.46,6930.0,15595.07
+channel,Referral,264,247,33.6,212,27.83,154,26.62,25149.13,15315.0,17811.32
+channel,Organic,318,297,29.63,266,23.31,214,20.09,19274.03,13015.0,13802.93
+channel,Paid Search,376,343,21.28,296,21.28,211,12.32,20730.03,9340.0,19221.39
+channel,Social,327,304,15.79,245,13.47,187,9.09,12334.4,8220.0,9417.35
+channel,Promo Campaign,214,205,13.17,188,8.51,165,5.45,10480.98,5735.0,6726.91

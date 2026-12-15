@@ -14,7 +14,7 @@ prior_attempts AS (
     FROM first_completed f
     JOIN raw_orders o
       ON o.customer_id = f.customer_id
-     AND o.status <> 'Completed'
+     AND o.status IN ('Cancelled', 'Refunded')
      AND o.order_date < f.first_completed_date
     GROUP BY f.customer_id
 )

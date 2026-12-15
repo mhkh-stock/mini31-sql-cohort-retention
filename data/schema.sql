@@ -10,18 +10,29 @@
 --   * MONTH OFFSET = calendar months since the cohort month
 --     (offset 0 = cohort month itself, retention 100% by definition).
 --   * A (cohort, offset) cell is OBSERVABLE only if that calendar
---     month is inside the data window (Jul 2024 .. Dec 2025).
+--     month is inside the data window (the completed-order months
+--     present in the file; Jul 2024 .. Dec 2025 on the SAMPLE).
 --     Unobservable cells are absent, never zero (right-censoring).
+--
+-- Inputs are validated by src/validate.py before loading (governed
+-- statuses, positive integer amounts, no orphans or conflicting
+-- duplicates); the table constraints below are a second line of
+-- defence so a bad row can never load silently.
 --
 -- demo.db is rebuilt by src/build.py and is NOT uploaded to GitHub.
 
 CREATE TABLE raw_customers (
-    customer_id TEXT, customer_name TEXT, city TEXT, segment TEXT,
-    acquisition_channel TEXT, signup_date TEXT
+    customer_id TEXT PRIMARY KEY, customer_name TEXT NOT NULL,
+    city TEXT NOT NULL, segment TEXT NOT NULL,
+    acquisition_channel TEXT NOT NULL, signup_date TEXT NOT NULL
 );
 CREATE TABLE raw_orders (
-    order_id TEXT, customer_id TEXT, order_date TEXT,
-    status TEXT, order_amount_pkr INTEGER
+    order_id TEXT PRIMARY KEY,
+    customer_id TEXT NOT NULL REFERENCES raw_customers(customer_id),
+    order_date TEXT NOT NULL,
+    status TEXT NOT NULL
+        CHECK (status IN ('Completed', 'Cancelled', 'Refunded')),
+    order_amount_pkr INTEGER NOT NULL CHECK (order_amount_pkr > 0)
 );
 
 -- Completed orders only, with a numeric month index (year*12+month)

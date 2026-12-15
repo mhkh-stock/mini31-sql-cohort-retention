@@ -17,7 +17,11 @@ activity, a cohort, or revenue (definition in `schema.sql`).
 | `demo.db` | — | Built SQLite DB; gitignored, rebuilt by `src/build.py`, not uploaded |
 
 Acquisition channels: Organic, Referral, Paid Search, Social,
-Promo Campaign. Paid/social share grows over the window while
+Promo Campaign. Signup dates never postdate the customer's first
+order. `src/validate.py` enforces the input rules (governed
+statuses, positive whole-PKR amounts, strict ISO dates, no orphan
+orders, no conflicting duplicates) before any build output is
+written. Paid/social share grows over the window while
 organic/referral shrink, so channel mix and cohort era are
 confounded by design (Lesson 9 reads them side by side).
 

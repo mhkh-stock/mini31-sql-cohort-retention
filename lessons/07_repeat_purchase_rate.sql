@@ -44,4 +44,5 @@ SELECT 'ALL mature cohorts (6+ months observable)',
        NULL
 FROM by_cohort, max_idx
 WHERE max_idx.m - cohort_index >= 6
+HAVING COUNT(*) > 0
 ORDER BY cohort_month;

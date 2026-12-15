@@ -1,6 +1,6 @@
 # Mini #31 — SQL Cohort Retention Pack
 
-**Status:** built and verified locally; ready to publish.
+**Status:** published; built and verified locally, checks green.
 
 **SAMPLE / DEMO data only.** Bannu Bazaar Online is a fictional
 store invented for this pack (a fresh name, not reused from earlier
@@ -49,9 +49,9 @@ Stated once in `data/schema.sql` as views, used by every lesson:
 | Had a cancelled/refunded attempt before first completed order | 120 customers (cohort still = first completed month) |
 | Pooled retention (observable denominators) | m1 22.85% · m3 19.30% · m6 14.61% · m12 10.44% |
 | Repeat-purchase rate | 64.91% all cohorts; **76.05%** mature cohorts only (6+ months observable, 708 of 931) |
-| Median time to second order | 52 days (973 repeaters) |
+| Median time to second order | 52 days (973 repeaters); **62 days** among mature-cohort repeaters — recent cohorts can only show fast second orders, so the all-cohort median is biased down by censoring |
 | Promo cohort Mar 2025 | 174 customers (58.0% Promo Campaign); m1 18.39%, m3 9.20%, m6 8.05% |
-| Bulk buyer | one PKR 1,850,000 order (2024-09 cohort): cohort mean LTV PKR 50,715.97 vs PKR 19,645.74 without it; median PKR 13,630 |
+| Bulk buyer | one PKR 1,850,000 order (2024-09 cohort): cohort mean LTV PKR 50,715.97 vs PKR 19,645.74 without that customer; median PKR 13,630 |
 | Best / worst channel at m3 | Referral 27.83% vs Promo Campaign 8.51% |
 | Dormant 180d+ at 2025-12-31 | 448 customers (29.89% of cohort customers) |
 | Triangle | 171 observable cells; 153 of 324 right-censored (absent, not zero) |
@@ -89,16 +89,21 @@ Stated once in `data/schema.sql` as views, used by every lesson:
 | 6 | Cumulative LTV per customer (window SUM) | `lessons/06_cumulative_ltv_per_customer.sql` | 171 cells |
 | 7 | Repeat-purchase rate (+ mature-only total) | `lessons/07_repeat_purchase_rate.sql` | 20 rows |
 | 8 | Time to second order (ROW_NUMBER buckets) | `lessons/08_time_to_second_order.sql` | 8 rows |
-| 9 | Cohort quality: era + channel, observable denominators, mean vs median LTV | `lessons/09_cohort_quality_comparison.sql` | 8 rows |
+| 9 | Cohort quality: era + channel, observable denominator per offset, mean vs median LTV | `lessons/09_cohort_quality_comparison.sql` | 8 rows |
 | 10 | Churn-risk / dormant slice (90d / 180d) | `lessons/10_churn_risk_dormant.sql` | 18 rows |
 
 Reading the triangle: **across** a row is one cohort decaying with
 age; **down** a column compares cohorts at the same age — the only
 fair comparison. Early cohorts (Jul–Dec 2024) hold m1 28.02% /
-m3 20.33% / m6 15.66%; the Middle era drops to 19.05% / 16.40% /
-13.93% under the promo cohort; Recent cohorts (Jul–Dec 2025) are
-back to m1 23.44% / m3 23.91%, and their m6 is honestly blank —
-not one Recent cohort can reach month 6 inside the window.
+m3 20.33% / m6 15.66%; the Middle era drops to m1 19.05% /
+m3 16.40% / m6 13.93% under the promo cohort; Recent cohorts
+(Jul–Dec 2025) are back to m1 23.44% / m3 23.91%, and their m6 is
+honestly blank — not one Recent cohort can reach month 6 inside
+the window. Lesson 9 shows the observable denominator behind
+every such rate: the Recent m3 figure rests on 276 of its 568
+customers (only Jul–Sep 2025 cohorts can reach month 3), and its
+first-4-months LTV on the same 276 — same-age, but not the whole
+era, and the table says so.
 
 ## What is inside
 
@@ -110,7 +115,8 @@ not one Recent cohort can reach month 6 inside the window.
 | `data/README.md` | Data dictionary + planted traps |
 | `lessons/01..10_*.sql` | The 10 numbered lessons (one SELECT each) |
 | `src/generate_data.py` | Deterministic SAMPLE generator (seed 311) |
-| `src/build.py` | Load → lessons → summary, wide triangle, charts, guide |
+| `src/validate.py` | Input validation: governed statuses, positive integer amounts, no orphans/conflicting duplicates |
+| `src/build.py` | Validate → load → lessons → summary, wide triangle, charts, guide (staged; bad input leaves previous outputs untouched) |
 | `src/checks.py` | Independent verification from the raw CSVs (stdlib only) |
 | `outputs/lesson_*.csv` | One result file per lesson |
 | `outputs/retention_triangle_wide_pct.csv` | Triangle in wide form (blank = censored) |
@@ -130,6 +136,14 @@ python3 src/checks.py          # independent verification, all pass
 ```
 
 `data/demo.db` is rebuilt locally and gitignored (not uploaded).
+Inputs are validated before anything is written: an unknown or
+empty status, a bad amount/date, an orphan order or a conflicting
+duplicate stops the build with a one-line FAIL naming the file and
+line, leaving the previous database and outputs untouched —
+nothing silently drops out of revenue or a cohort. Identical
+re-landed rows are absorbed and counted, never double-counted,
+and a channel outside the five named ones lands in Lesson 2's
+`other_channels` column so the mix always sums to the cohort.
 
 ## Definitions
 
@@ -141,10 +155,11 @@ python3 src/checks.py          # independent verification, all pass
   later month. They differ: 64.91% vs 60.51% overall.
 - **LTV** = cumulative Completed revenue per cohort customer
   (mean unless stated median). Revenue, not profit.
-- **Dormant 90d/180d** = no Completed order in the last 90/180
-  days as of 2025-12-31. A recency slice, not a churn model —
-  recent cohorts cannot be 180d-dormant yet, by arithmetic.
-- **Mature cohort** = 6+ months observable in the window
+- **Dormant 90d/180d** = last Completed order more than 90/180
+  days before 2025-12-31 (exactly 90 days ago still counts as
+  active). A recency slice, not a churn model — recent cohorts
+  cannot be 180d-dormant yet, by arithmetic.
+- **Mature cohort** = reached month offset 6 inside the window
   (cohorts Jul 2024 – Jun 2025, 931 customers).
 
 ## Honest limits

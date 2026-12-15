@@ -1,5 +1,7 @@
 -- Lesson 2: cohort size, share, cumulative customers, and the
--- acquisition-channel mix inside each cohort. Mar 2025 is the planted
+-- acquisition-channel mix inside each cohort (any channel outside the
+-- five named ones lands in other_channels, so the mix always sums to
+-- the cohort size). Mar 2025 is the planted
 -- promo month: ~2.2x normal size and mostly Promo Campaign signups,
 -- which is why its later retention must be read with that mix in mind.
 SELECT s.cohort_month,
@@ -19,6 +21,10 @@ SELECT s.cohort_month,
                 THEN 1 ELSE 0 END) AS social,
        SUM(CASE WHEN cc.acquisition_channel = 'Promo Campaign'
                 THEN 1 ELSE 0 END) AS promo_campaign,
+       SUM(CASE WHEN cc.acquisition_channel NOT IN
+                     ('Organic', 'Referral', 'Paid Search', 'Social',
+                      'Promo Campaign')
+                THEN 1 ELSE 0 END) AS other_channels,
        ROUND(100.0 * SUM(CASE WHEN cc.acquisition_channel
                                    = 'Promo Campaign'
                               THEN 1 ELSE 0 END) / s.cohort_size, 1)

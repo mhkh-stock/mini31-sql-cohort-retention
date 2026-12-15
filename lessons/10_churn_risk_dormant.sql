@@ -1,5 +1,7 @@
--- Lesson 10: churn-risk / dormant slice as of 2025-12-31 (window
--- end). Dormant = no COMPLETED order in the last 90 / 180 days.
+-- Lesson 10: churn-risk / dormant slice as of the last day of the
+-- last completed-order month (2025-12-31 on the SAMPLE window).
+-- Dormant 90d = last COMPLETED order more than 90 days before
+-- that date (exactly 90 days ago still counts as active).
 -- Trap: recent cohorts CANNOT be 180-day dormant yet, so their low
 -- dormant share is arithmetic, not loyalty. The revenue column is
 -- the historical completed revenue sitting in dormant customers --
@@ -8,7 +10,14 @@ WITH per_customer AS (
     SELECT cc.cohort_month, cc.cohort_index, cc.customer_id,
            MAX(o.order_date) AS last_completed_date,
            SUM(o.order_amount_pkr) AS ltv_to_date,
-           CAST(julianday('2025-12-31') - julianday(MAX(o.order_date))
+           CAST(julianday((SELECT date(
+                      printf('%04d-%02d-01',
+                             (MAX(month_index) - 1) / 12,
+                             MAX(month_index)
+                               - ((MAX(month_index) - 1) / 12) * 12),
+                      '+1 month', '-1 day')
+                    FROM v_completed_orders))
+                - julianday(MAX(o.order_date))
                 AS INTEGER) AS days_since_last_order
     FROM v_customer_cohort cc
     JOIN v_completed_orders o ON o.customer_id = cc.customer_id

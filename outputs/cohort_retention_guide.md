@@ -1,6 +1,6 @@
 # Mini #31 guide — cohort retention in pure SQL
 
-SAMPLE data only (fictional Bannu Bazaar Online). 18 cohort months, Jul 2024 – Dec 2025, SQLite.
+SAMPLE data only (fictional Bannu Bazaar Online). 18 cohort months, 2024-07 to 2025-12, SQLite.
 
 ## The definition (one, everywhere)
 
@@ -8,7 +8,7 @@ SAMPLE data only (fictional Bannu Bazaar Online). 18 cohort months, Jul 2024 –
 - Cohort = month of the first **Completed** order. Cancelled and
   Refunded orders never create activity, a cohort, or revenue.
 - Offset = calendar months since the cohort month (0 = cohort month).
-- Cells beyond Dec 2025 are **absent** (right-censored), never zero.
+- Cells beyond 2025-12 are **absent** (right-censored), never zero.
 
 ## Run it
 
@@ -27,11 +27,11 @@ python3 src/checks.py          # independent verification, all pass
 | Cohort customers | 1,499 in 18 cohorts |
 | Orders | 4,291 (3,883 Completed, 295 Cancelled, 113 Refunded) |
 | Completed revenue | PKR 26,839,280 |
-| Pooled retention m1 / m3 / m6 / m12 | 22.85% / 19.3% / 14.61% / 10.44% (observable denominators) |
-| Repeat-purchase rate, mature cohorts (6+ months) | 76.05% |
-| Median days to second order | 52 |
-| Promo cohort Mar 2025 | 174 customers, 58.0% Promo Campaign, m1 retention 18.39% |
-| Bulk buyer | one PKR 1,850,000 order in the 2024-09 cohort: mean LTV PKR 50,716 vs PKR 19,646 without it; median PKR 13,630 |
+| Pooled retention | m1 22.85% / m3 19.30% / m6 14.61% / m12 10.44% (observable denominators) |
+| Repeat-purchase rate, mature cohorts (reached month 6) | 76.05% (931 customers) |
+| Median days to second order | 52 among 973 repeaters; 62 among mature-cohort repeaters (recent cohorts can only show fast second orders, so the all-cohort median is biased down) |
+| Promo cohort 2025-03 | 174 customers, 58.0% Promo Campaign, m1 retention 18.39% |
+| Bulk buyer | one PKR 1,850,000 order in the 2024-09 cohort: mean LTV PKR 50,716 vs PKR 19,646 without that customer; median PKR 13,630 |
 | Dormant 180d+ at 2025-12-31 | 448 customers (29.89%) |
 | Triangle | 171 observable cells, 153 censored of 324 |
 
@@ -41,7 +41,10 @@ Across a row: one cohort decaying with age. Down a column: cohorts
 compared at the same age — the only fair comparison. The grey
 lower-right of the heatmap is the future: those cells do not exist
 yet, and treating them as zeros is the classic cohort-analysis lie.
-Offset 0 is 100% by definition, not by performance.
+Offset 0 is 100% by definition, not by performance. Era and
+channel rates in Lesson 9 show the observable denominator for
+each offset, because a recent segment's m3/m6 rate rests only
+on its oldest cohorts.
 
 ## The 10 lessons
 

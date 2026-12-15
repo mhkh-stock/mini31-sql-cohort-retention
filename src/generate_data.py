@@ -196,6 +196,20 @@ def main():
                                       weights=[70, 30])[0],
                           amount(rng, channel, False))
 
+    # Signup must not postdate the customer's first order (a second
+    # order randomised inside the cohort month could otherwise land
+    # before the signup date). Clamp, consuming no randomness, so
+    # every order and headline stays exactly as seeded.
+    earliest = {}
+    for o in orders:
+        cid = o["customer_id"]
+        if cid not in earliest or o["order_date"] < earliest[cid]:
+            earliest[cid] = o["order_date"]
+    for c in customers:
+        first = earliest.get(c["customer_id"])
+        if first is not None and c["signup_date"] > first:
+            c["signup_date"] = first
+
     customers.sort(key=lambda r: r["customer_id"])
     orders.sort(key=lambda r: (r["order_date"], r["order_id"]))
     for i, o in enumerate(orders, 1):   # ids chronological in the file

@@ -3,7 +3,10 @@
 -- has exactly one row (offset 0) and no fake zeros beyond the window.
 -- A real zero (observable month, nobody returned) DOES appear.
 WITH RECURSIVE offsets(n) AS (
-    SELECT 0 UNION ALL SELECT n + 1 FROM offsets WHERE n < 17
+    -- every offset the window can show: first cohort to last month
+    SELECT 0 UNION ALL SELECT n + 1 FROM offsets
+    WHERE n < (SELECT MAX(month_index) FROM v_completed_orders)
+              - (SELECT MIN(cohort_index) FROM v_cohort_sizes)
 ),
 spine AS (
     -- every OBSERVABLE (cohort, offset) cell; censored cells excluded
